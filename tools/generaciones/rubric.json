@@ -1,0 +1,16 @@
+{
+  "study": "Generaciones 2026",
+  "scale": "0-3 per criterion; score = sum(level/3 * weight)",
+  "criteria": [
+    {"key": "proyecto", "label": "Proyecto visible", "weight": 25, "question": "¿Muestra su modelo con evidencia?",
+     "levels": ["No describe su modelo educativo", "Describe su modelo en texto", "Muestra proyectos o trabajo de alumnos", "Muestra trabajo de alumnos fechado, con resultados y actualizado cada ciclo"]},
+    {"key": "admision", "label": "Experiencia de admisión", "weight": 25, "question": "¿Una familia sabe cómo conocerlo y cuánto cuesta?",
+     "levels": ["Solo un medio de contacto", "Visita o sesión con cita", "Jornada con fecha publicada o recorrido virtual", "Jornada publicada, recorrido virtual, proceso y costos claros"]},
+    {"key": "egresados", "label": "Comunidad de egresados", "weight": 20, "question": "¿Se sabe qué hacen quienes salen del colegio?",
+     "levels": ["Sin mención", "Mención o sección de exalumnos", "Destinos de egresados publicados", "Red activa: eventos, historias o mentoría recientes"]},
+    {"key": "memoria", "label": "Memoria", "weight": 15, "question": "¿Guarda y muestra su historia?",
+     "levels": ["Sin historia publicada", "Años o fundación en texto", "Sección de historia o línea del tiempo", "Archivo o sala de memoria accesible"]},
+    {"key": "comunicacion", "label": "Comunicación anual", "weight": 15, "question": "¿Rinde cuentas a las familias cada ciclo?",
+     "levels": ["Sin publicaciones", "Noticias o blog", "Publicación periódica (revista, anuario)", "Informe anual a familias publicado"]}
+  ]
+}

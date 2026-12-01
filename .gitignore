@@ -14,3 +14,6 @@ tools/industria/lotes/
 
 # Python
 __pycache__/
+
+# Generaciones — fichas por colegio (nunca al repo)
+tools/generaciones/fichas/
