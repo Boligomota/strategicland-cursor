@@ -28,21 +28,25 @@ function probarLote() {
   enviar_('rives', yo, 'Postulación remota · Diseñador Gráfico Freelance — Juan Luis Contreras');
 }
 
+// Sent 2026-12-02
 function enviarUltra() {
   enviar_('ultra', 'julieta@ultra.org.mx',
     'Postulación remota · Diseñador Sr. — Juan Luis Contreras');
 }
 
+// Sent 2026-12-02
 function enviarTrendsetera() {
   enviar_('trendsetera', 'recruitment@trendsetera.com.mx',
     'Postulación remota · Senior Creative Strategist — Juan Luis Contreras');
 }
 
+// Sent 2026-12-02
 function enviarDarox() {
   enviar_('darox', 'contacto@darox.es',
     'Postulación remota · Diseñador Gráfico — Juan Luis Contreras');
 }
 
+// Sent 2026-12-02
 function enviarRives() {
   enviar_('rives', 'talent@rivestudio.es',
     'Postulación remota · Diseñador Gráfico Freelance — Juan Luis Contreras');
