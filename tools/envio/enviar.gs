@@ -19,6 +19,35 @@ function enviarEvoli() {
     'Colaboración · Evoli Studio — Juan Luis Contreras');
 }
 
+// Lote 2026-12 · prueba: manda los 4 a tu correo en una sola ejecución
+function probarLote() {
+  const yo = 'juanluis.contreras@gmail.com';
+  enviar_('ultra', yo, 'Postulación remota · Diseñador Sr. — Juan Luis Contreras');
+  enviar_('trendsetera', yo, 'Postulación remota · Senior Creative Strategist — Juan Luis Contreras');
+  enviar_('darox', yo, 'Postulación remota · Diseñador Gráfico — Juan Luis Contreras');
+  enviar_('rives', yo, 'Postulación remota · Diseñador Gráfico Freelance — Juan Luis Contreras');
+}
+
+function enviarUltra() {
+  enviar_('ultra', 'julieta@ultra.org.mx',
+    'Postulación remota · Diseñador Sr. — Juan Luis Contreras');
+}
+
+function enviarTrendsetera() {
+  enviar_('trendsetera', 'recruitment@trendsetera.com.mx',
+    'Postulación remota · Senior Creative Strategist — Juan Luis Contreras');
+}
+
+function enviarDarox() {
+  enviar_('darox', 'contacto@darox.es',
+    'Postulación remota · Diseñador Gráfico — Juan Luis Contreras');
+}
+
+function enviarRives() {
+  enviar_('rives', 'talent@rivestudio.es',
+    'Postulación remota · Diseñador Gráfico Freelance — Juan Luis Contreras');
+}
+
 function enviar_(pagina, para, asunto) {
   const url = 'https://wemakenoisenotdigital.com/' + pagina + '.html';
   const res = UrlFetchApp.fetch(url + '?v=' + Date.now(), { muteHttpExceptions: true });
