@@ -86,7 +86,7 @@ def build(school):
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-top:1px solid #393632;"><tr><td style="padding-top:30px;">
       <p class="f-mono" style="margin:0 0 12px; font-size:10px; color:#938f8a; text-transform:uppercase; letter-spacing:2px;">Para la evaluación a fondo</p>
       <table role="presentation" width="100%" cellpadding="0" cellspacing="0">{missing}</table>
-      <p class="f-body" style="margin:18px 0 22px; font-size:15px; line-height:1.6; color:#bebbb6;">La evaluación a fondo revisa estos puntos con evidencia del propio colegio y pasa por jurado. Cuesta $15,000 MXN y se descuenta completa si el colegio contrata cualquier servicio de wmn/nd.</p>
+      <p class="f-body" style="margin:18px 0 22px; font-size:15px; line-height:1.6; color:#bebbb6;">La evaluación a fondo revisa estos puntos con evidencia del propio colegio y pasa por jurado. Cuesta $15,000 MXN y se descuenta completo si el colegio contrata cualquier servicio de wmn/nd.</p>
       <table role="presentation" cellpadding="0" cellspacing="0"><tr><td style="border:1px solid #ff5e00; border-radius:4px;">
         <a href="https://wa.me/{WA}" class="f-mono" style="display:inline-block; padding:13px 26px; font-size:11px; color:#ff5e00; text-decoration:none; text-transform:uppercase; letter-spacing:1px;">Pedir la evaluación a fondo &rarr;</a></td></tr></table>
     </td></tr></table></td></tr>
