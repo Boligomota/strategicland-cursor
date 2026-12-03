@@ -21,7 +21,9 @@ const norm = (s) => s.replace(/ /g, ' ').replace(/\s+/g, ' ').trim().toLowerCas
       if (!/checking your browser|just a moment/i.test(t)) break;
       await page.waitForTimeout(5000);
     }
-    return (cache[url] = norm(t));
+    // Hidden carousels, counters and accordions are in the DOM but not in innerText: keep both.
+    const src = await page.evaluate(() => document.body ? document.body.textContent : '');
+    return (cache[url] = { visible: norm(t), source: norm(src) });
   };
   let failed = 0;
   for (const key of process.argv.slice(2)) {
@@ -32,9 +34,11 @@ const norm = (s) => s.replace(/ /g, ' ').replace(/\s+/g, ' ').trim().toLowerCas
       const res = { level: c.level, quotes: [], images: [] };
       for (const q of c.quotes || []) {
         const t = await textOf(q.url);
-        const ok = t !== null && t.includes(norm(q.text));
+        const n = norm(q.text);
+        const vis = t !== null && t.visible.includes(n);
+        const ok = vis || (t !== null && t.source.includes(n));
         if (!ok) failed++;
-        res.quotes.push({ ...q, ok, reason: t === null ? 'page did not load' : ok ? '' : 'quote not found' });
+        res.quotes.push({ ...q, ok, reason: t === null ? 'page did not load' : vis ? '' : ok ? 'in page source, not visible on load (carousel, counter or collapsed block)' : 'quote not found' });
       }
       for (const [i, im] of (c.images || []).entries()) {
         const file = `capturas/${key}-${crit}-${i}.png`;
