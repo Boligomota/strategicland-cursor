@@ -1,0 +1,33 @@
+{
+ "page": "colegios-humboldt",
+ "ficha": "ficha-humboldt-4fdc9ae2",
+ "score": 68,
+ "name": {
+  "label": "Colegio Alemán Humboldt",
+  "en": "el Colegio Alemán Humboldt",
+  "sentence": "el Colegio Alemán Humboldt",
+  "con": "con el Colegio Alemán Humboldt",
+  "a": "al Colegio Alemán Humboldt"
+ },
+ "observations": [
+  "Más de 8,000 exalumnos y un almuerzo cada dos años en México y Alemania. Esa comunidad vive en la sección de exalumnos, lejos de la admisión.",
+  "En Facebook publica el segundo lugar de sus alumnos en MakeX México 2026. Ese trabajo no llega a la página de admisiones.",
+  "Su línea del tiempo arranca con 16 alumnos en la calle Coliseo Nuevo. La historia está, pero su sitio dice «130 años en México» y también «más de 128 años»."
+ ],
+ "offer": {
+  "h2": "Museografía permanente<br>y laboratorio en su jornada",
+  "intro": "Sus juntas informativas ya existen. Proponemos dos piezas para que cuenten lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "05",
+    "title": "Museografía permanente",
+    "text": "Una sala en el plantel con el trabajo real de sus alumnos, MakeX incluido, y la historia del colegio, de Coliseo Nuevo a hoy, convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su junta informativa."
+   },
+   {
+    "n": "02",
+    "title": "Laboratorio dentro de su jornada",
+    "text": "Un reto de 90 a 120 minutos que padres e hijos resuelven en equipo dentro de su junta informativa. wmn/nd diseña y facilita la dinámica; el colegio observa y evalúa."
+   }
+  ]
+ }
+}

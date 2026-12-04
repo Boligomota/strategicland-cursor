@@ -1,0 +1,33 @@
+{
+ "page": "colegios-greengates",
+ "ficha": "ficha-greengates-fa96b10b",
+ "score": 67,
+ "name": {
+  "label": "Greengates School",
+  "en": "Greengates School",
+  "sentence": "Greengates School",
+  "con": "con Greengates School",
+  "a": "a Greengates School"
+ },
+ "observations": [
+  "Su 75 aniversario tiene sitio propio, con álbumes por década y un muro donde la comunidad sube recuerdos. La memoria ya existe; vive fuera de su sitio principal.",
+  "Publica el MIT Global Challenge con alumnos nombrados y fecha. Es trabajo real de sus alumnos, contado como noticia.",
+  "Tiene tour virtual y un open house virtual el 8 de diciembre: la admisión existe, falta que cuente lo que el colegio produce."
+ ],
+ "offer": {
+  "h2": "Museografía permanente<br>y laboratorio en su jornada",
+  "intro": "Su open house ya existe. Proponemos dos piezas para que cuente lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "05",
+    "title": "Museografía permanente",
+    "text": "Una sala en el plantel con el trabajo real de sus alumnos y sus 75 años, conectada al archivo digital que ya construyeron. Es lo que la familia recorre durante su open house."
+   },
+   {
+    "n": "02",
+    "title": "Laboratorio dentro de su jornada",
+    "text": "Un reto de 90 a 120 minutos que padres e hijos resuelven en equipo dentro de su open house. wmn/nd diseña y facilita la dinámica; el colegio observa y evalúa."
+   }
+  ]
+ }
+}

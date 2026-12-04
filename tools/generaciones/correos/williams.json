@@ -1,0 +1,33 @@
+{
+ "page": "colegios-williams",
+ "ficha": "ficha-williams-22018d2b",
+ "score": 57,
+ "name": {
+  "label": "Colegio Williams",
+  "en": "el Colegio Williams",
+  "sentence": "el Colegio Williams",
+  "con": "con el Colegio Williams",
+  "a": "al Colegio Williams"
+ },
+ "observations": [
+  "Fundado en 1899: «+126 años formando generaciones» cabe hoy en una línea de su sitio, sin sección de historia.",
+  "Nombra egresados en Oxford, Yale y UNAM. Las historias en video de sus exalumnos son de hace años.",
+  "El proyecto de alumnos más reciente que encontramos en su sitio es un concurso de catapultas de 2019."
+ ],
+ "offer": {
+  "h2": "Museografía permanente<br>y laboratorio en su jornada",
+  "intro": "Sus jornadas de admisión ya existen. Proponemos dos piezas para que la próxima cuente lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "05",
+    "title": "Museografía permanente",
+    "text": "Una sala en el campus con el trabajo real de sus alumnos y su historia desde 1899, convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su jornada."
+   },
+   {
+    "n": "02",
+    "title": "Laboratorio dentro de su jornada",
+    "text": "Un reto de 90 a 120 minutos que padres e hijos resuelven en equipo dentro de su jornada. wmn/nd diseña y facilita la dinámica; el colegio observa y evalúa."
+   }
+  ]
+ }
+}
