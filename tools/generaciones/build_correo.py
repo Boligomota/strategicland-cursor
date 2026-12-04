@@ -41,7 +41,6 @@ def build(d):
     b = s.index('</td>', s.index('el colegio observa y evalúa.</p>')) + 5
     r1, r2 = of["rows"]
     s = s[:a] + ROW.format(**r1) + "\n                </tr>\n                <tr>\n                  " + ROW.format(**r2) + s[b:]
-    s = one(s, "Lo de arriba es por donde empezaríamos con NC School CDMX.", f"Lo de arriba es por donde empezaríamos {n['con']}.")
     s = one(s, 'color:#bebbb6;">50<span', f'color:#bebbb6;">{d["score"]}<span')
     s = one(s, "g/ficha-nc-cdmx-67f3dac1.html", f"g/{d['ficha']}.html")
     s = one(s, "lo que hace único a NC School CDMX:", f"lo que hace único {n['a']}:")
