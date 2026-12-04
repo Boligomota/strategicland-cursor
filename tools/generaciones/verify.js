@@ -23,7 +23,8 @@ const norm = (s) => s.replace(/ /g, ' ').replace(/\s+/g, ' ').trim().toLowerCas
     }
     // Hidden carousels, counters and accordions are in the DOM but not in innerText: keep both.
     const src = await page.evaluate(() => document.body ? document.body.textContent : '');
-    return (cache[url] = { visible: norm(t), source: norm(src) });
+    const hrefs = await page.evaluate(() => [...document.querySelectorAll('a[href]')].map(a => a.href).join(' '));
+    return (cache[url] = { visible: norm(t), source: norm(src), hrefs: hrefs.toLowerCase() });
   };
   let failed = 0;
   for (const key of process.argv.slice(2)) {
@@ -35,8 +36,9 @@ const norm = (s) => s.replace(/ /g, ' ').replace(/\s+/g, ' ').trim().toLowerCas
       for (const q of c.quotes || []) {
         const t = await textOf(q.url);
         const n = norm(q.text);
-        const vis = t !== null && t.visible.includes(n);
-        const ok = vis || (t !== null && t.source.includes(n));
+        // q.href: the evidence is a link on the page (e.g. a virtual-tour URL), not visible text
+        const vis = t !== null && (q.href ? t.hrefs.includes(n) : t.visible.includes(n));
+        const ok = vis || (t !== null && !q.href && t.source.includes(n));
         if (!ok) failed++;
         res.quotes.push({ ...q, ok, reason: t === null ? 'page did not load' : vis ? '' : ok ? 'in page source, not visible on load (carousel, counter or collapsed block)' : 'quote not found' });
       }
