@@ -52,6 +52,63 @@ function enviarRives() {
     'Postulación remota · Diseñador Gráfico Freelance — Juan Luis Contreras');
 }
 
+// ─── Generaciones 2026 · colegios (tanda 1) ─────────────────────────────
+// Replies go to pulse@. To send FROM pulse@, set COLEGIOS_FROM once the
+// Gmail "Send mail as" alias exists; leave it empty to send from this account.
+const COLEGIOS_FROM  = '';
+const COLEGIOS_REPLY = 'pulse@wemakenoisenotdigital.com';
+const COLEGIOS_NAME  = 'Juan Luis Contreras · wmn/nd';
+
+function asuntoColegio_(colegio) {
+  return 'Generaciones 2026 · Su ficha está lista — ' + colegio;
+}
+
+// Prueba: manda los 5 a tu correo en una sola ejecución
+function probarColegios() {
+  const yo = 'juanluis.contreras@gmail.com';
+  enviarColegio_('colegios-nc-cdmx', yo, asuntoColegio_('NC School CDMX'));
+  enviarColegio_('colegios-humboldt', yo, asuntoColegio_('Colegio Alemán Humboldt'));
+  enviarColegio_('colegios-greengates', yo, asuntoColegio_('Greengates School'));
+  enviarColegio_('colegios-williams', yo, asuntoColegio_('Colegio Williams'));
+  enviarColegio_('colegios-durkheim', yo, asuntoColegio_('Colegio Inglés Durkheim'));
+}
+
+function enviarNC() {
+  enviarColegio_('colegios-nc-cdmx', 'admisiones@ncschool.mx', asuntoColegio_('NC School CDMX'));
+}
+
+function enviarHumboldt() {
+  enviarColegio_('colegios-humboldt', 'contacto@humboldt.edu.mx', asuntoColegio_('Colegio Alemán Humboldt'));
+}
+
+function enviarGreengates() {
+  enviarColegio_('colegios-greengates', 'ggcommunications@greengates.edu.mx', asuntoColegio_('Greengates School'));
+}
+
+function enviarWilliams() {
+  enviarColegio_('colegios-williams', 'social@colegiowilliams.edu.mx', asuntoColegio_('Colegio Williams'));
+}
+
+function enviarDurkheim() {
+  enviarColegio_('colegios-durkheim', 'dnp@inglesdurkheim.edu.mx', asuntoColegio_('Colegio Inglés Durkheim'));
+}
+
+function enviarColegio_(pagina, para, asunto) {
+  const url = 'https://wemakenoisenotdigital.com/' + pagina + '.html';
+  const res = UrlFetchApp.fetch(url + '?v=' + Date.now(), { muteHttpExceptions: true });
+  if (res.getResponseCode() !== 200) {
+    throw new Error('No se pudo leer ' + url + ' (código ' + res.getResponseCode() + ')');
+  }
+  const opciones = {
+    htmlBody: res.getContentText('UTF-8'),
+    name: COLEGIOS_NAME,
+    replyTo: COLEGIOS_REPLY
+  };
+  if (COLEGIOS_FROM) opciones.from = COLEGIOS_FROM;
+  GmailApp.sendEmail(para, asunto, 'wmn/nd · Generaciones 2026. Ver en navegador: ' + url, opciones);
+  Logger.log('Enviado a ' + para + ' · ' + url);
+}
+
 function enviar_(pagina, para, asunto) {
   const url = 'https://wemakenoisenotdigital.com/' + pagina + '.html';
   const res = UrlFetchApp.fetch(url + '?v=' + Date.now(), { muteHttpExceptions: true });
