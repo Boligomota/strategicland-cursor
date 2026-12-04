@@ -53,9 +53,10 @@ function enviarRives() {
 }
 
 // ─── Generaciones 2026 · colegios (tanda 1) ─────────────────────────────
-// Replies go to pulse@. To send FROM pulse@, set COLEGIOS_FROM once the
-// Gmail "Send mail as" alias exists; leave it empty to send from this account.
-const COLEGIOS_FROM  = '';
+// Everything wmn/nd goes out FROM pulse@. Gmail only allows it if pulse@ is a
+// "Send mail as" alias of the account running this script; if it is not, the
+// script stops before sending anything (it never falls back to another account).
+const COLEGIOS_FROM  = 'pulse@wemakenoisenotdigital.com';
 const COLEGIOS_REPLY = 'pulse@wemakenoisenotdigital.com';
 const COLEGIOS_NAME  = 'Juan Luis Contreras · wmn/nd';
 
@@ -63,7 +64,16 @@ function asuntoColegio_(colegio) {
   return 'Generaciones 2026 · Su ficha está lista — ' + colegio;
 }
 
-// Prueba: manda los 5 a tu correo en una sola ejecución
+// Revisa si pulse@ ya está listo para enviar desde esta cuenta (no envía nada)
+function revisarPulse() {
+  const alias = GmailApp.getAliases();
+  Logger.log('Alias "Enviar como" en esta cuenta: ' + (alias.length ? alias.join(', ') : 'ninguno'));
+  Logger.log(alias.map(function (a) { return a.toLowerCase(); }).indexOf(COLEGIOS_FROM) === -1
+    ? 'pulse@ NO está listo: los envíos de colegios se van a detener.'
+    : 'pulse@ listo: los envíos de colegios salen desde ' + COLEGIOS_FROM);
+}
+
+// Prueba: manda los 5 a tu correo, desde pulse@, en una sola ejecución
 function probarColegios() {
   const yo = 'juanluis.contreras@gmail.com';
   enviarColegio_('colegios-nc-cdmx', yo, asuntoColegio_('NC School CDMX'));
@@ -104,7 +114,11 @@ function enviarColegio_(pagina, para, asunto) {
     name: COLEGIOS_NAME,
     replyTo: COLEGIOS_REPLY
   };
-  if (COLEGIOS_FROM) opciones.from = COLEGIOS_FROM;
+  const alias = GmailApp.getAliases().map(function (a) { return a.toLowerCase(); });
+  if (alias.indexOf(COLEGIOS_FROM) === -1) {
+    throw new Error('No se envió nada: ' + COLEGIOS_FROM + ' no está configurado como "Enviar como" en esta cuenta de Gmail.');
+  }
+  opciones.from = COLEGIOS_FROM;
   GmailApp.sendEmail(para, asunto, 'wmn/nd · Generaciones 2026. Ver en navegador: ' + url, opciones);
   Logger.log('Enviado a ' + para + ' · ' + url);
 }
