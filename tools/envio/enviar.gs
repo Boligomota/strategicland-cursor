@@ -53,9 +53,9 @@ function enviarRives() {
 }
 
 // ─── Generaciones 2026 · colegios (tanda 1) ─────────────────────────────
-// Everything wmn/nd goes out FROM pulse@. Gmail only allows it if pulse@ is a
-// "Send mail as" alias of the account running this script; if it is not, the
-// script stops before sending anything (it never falls back to another account).
+// Everything wmn/nd goes out FROM pulse@. Works when the script runs in the
+// pulse@ account itself, or in an account that has pulse@ as a "Send mail as"
+// alias. Otherwise it stops before sending (never falls back to another account).
 const COLEGIOS_FROM  = 'pulse@wemakenoisenotdigital.com';
 const COLEGIOS_REPLY = 'pulse@wemakenoisenotdigital.com';
 const COLEGIOS_NAME  = 'Juan Luis Contreras · wmn/nd';
@@ -66,11 +66,13 @@ function asuntoColegio_(colegio) {
 
 // Revisa si pulse@ ya está listo para enviar desde esta cuenta (no envía nada)
 function revisarPulse() {
-  const alias = GmailApp.getAliases();
-  Logger.log('Alias "Enviar como" en esta cuenta: ' + (alias.length ? alias.join(', ') : 'ninguno'));
-  Logger.log(alias.map(function (a) { return a.toLowerCase(); }).indexOf(COLEGIOS_FROM) === -1
-    ? 'pulse@ NO está listo: los envíos de colegios se van a detener.'
-    : 'pulse@ listo: los envíos de colegios salen desde ' + COLEGIOS_FROM);
+  const cuenta = Session.getActiveUser().getEmail().toLowerCase();
+  const alias = GmailApp.getAliases().map(function (a) { return a.toLowerCase(); });
+  Logger.log('El script corre en: ' + cuenta);
+  Logger.log('Alias "Enviar como": ' + (alias.length ? alias.join(', ') : 'ninguno'));
+  Logger.log(cuenta === COLEGIOS_FROM || alias.indexOf(COLEGIOS_FROM) !== -1
+    ? 'pulse@ listo: los envíos de colegios salen desde ' + COLEGIOS_FROM
+    : 'pulse@ NO está listo: los envíos de colegios se van a detener.');
 }
 
 // Prueba: manda los 5 a tu correo, desde pulse@, en una sola ejecución
@@ -114,11 +116,14 @@ function enviarColegio_(pagina, para, asunto) {
     name: COLEGIOS_NAME,
     replyTo: COLEGIOS_REPLY
   };
+  const cuenta = Session.getActiveUser().getEmail().toLowerCase();
   const alias = GmailApp.getAliases().map(function (a) { return a.toLowerCase(); });
-  if (alias.indexOf(COLEGIOS_FROM) === -1) {
-    throw new Error('No se envió nada: ' + COLEGIOS_FROM + ' no está configurado como "Enviar como" en esta cuenta de Gmail.');
+  if (cuenta !== COLEGIOS_FROM) {
+    if (alias.indexOf(COLEGIOS_FROM) === -1) {
+      throw new Error('No se envió nada: el script corre en ' + cuenta + ' y ' + COLEGIOS_FROM + ' no está en su "Enviar como". Abre script.google.com con la cuenta ' + COLEGIOS_FROM + '.');
+    }
+    opciones.from = COLEGIOS_FROM;
   }
-  opciones.from = COLEGIOS_FROM;
   GmailApp.sendEmail(para, asunto, 'wmn/nd · Generaciones 2026. Ver en navegador: ' + url, opciones);
   Logger.log('Enviado a ' + para + ' · ' + url);
 }
