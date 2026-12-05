@@ -135,6 +135,27 @@ function enviarMadrid() {
   enviarColegio_('colegios-madrid', 'admisiones@colmadrid.edu.mx', asuntoColegio_('Colegio Madrid'));
 }
 
+// ─── Lunes · los 10 colegios (tandas 1 y 2) ─────────────────────────────
+// Prueba: los 10 a tu correo, desde pulse@
+function probarDiez() {
+  probarColegios();
+  probarTanda2();
+}
+
+// Envío real: los 10 colegios en una sola ejecución
+function enviarDiez() {
+  enviarNC();
+  enviarHumboldt();
+  enviarGreengates();
+  enviarWilliams();
+  enviarDurkheim();
+  enviarAIM();
+  enviarAnglia();
+  enviarCCMContadero();
+  enviarCCMPolanco();
+  enviarMadrid();
+}
+
 function enviarColegio_(pagina, para, asunto) {
   const url = 'https://wemakenoisenotdigital.com/' + pagina + '.html';
   const res = UrlFetchApp.fetch(url + '?v=' + Date.now(), { muteHttpExceptions: true });
