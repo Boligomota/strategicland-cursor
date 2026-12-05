@@ -1,0 +1,33 @@
+{
+ "page": "colegios-anglia",
+ "ficha": "ficha-anglia-c7d6916a",
+ "score": 55,
+ "name": {
+  "label": "Anglia Institute",
+  "en": "Anglia Institute",
+  "sentence": "Anglia Institute",
+  "con": "con Anglia Institute",
+  "a": "a Anglia Institute"
+ },
+ "observations": [
+  "Fundado en septiembre de 1974 en San Pedro Garza García por tres educadores.",
+  "Publica «100% High School Acceptance Rate» sin nombrar a dónde van sus egresados.",
+  "Tiene recorrido virtual y un open house en septiembre: la admisión existe, falta que cuente lo que el colegio produce."
+ ],
+ "offer": {
+  "h2": "Museografía permanente<br>y laboratorio en su jornada",
+  "intro": "Su open house ya existe. Proponemos dos piezas para que cuente lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "05",
+    "title": "Museografía permanente",
+    "text": "Una sala en el plantel con el trabajo real de sus alumnos y su historia desde 1974, convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su open house."
+   },
+   {
+    "n": "02",
+    "title": "Laboratorio dentro de su jornada",
+    "text": "Un reto de 90 a 120 minutos que padres e hijos resuelven en equipo dentro de su open house. wmn/nd diseña y facilita la dinámica; el colegio observa y evalúa."
+   }
+  ]
+ }
+}

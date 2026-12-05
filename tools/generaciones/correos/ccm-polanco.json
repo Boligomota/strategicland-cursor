@@ -1,0 +1,33 @@
+{
+ "page": "colegios-ccm-polanco",
+ "ficha": "ficha-ccm-polanco-2a1ce6d9",
+ "score": 68,
+ "name": {
+  "label": "Colegio Ciudad de México · Polanco",
+  "en": "el Colegio Ciudad de México en Polanco",
+  "sentence": "el Colegio Ciudad de México en Polanco",
+  "con": "con el Colegio Ciudad de México en Polanco",
+  "a": "al Colegio Ciudad de México en Polanco"
+ },
+ "observations": [
+  "Sus exalumnos tienen cuenta propia y se reunieron el 23 de mayo de 2026 en Polanco. En esa comunidad no aparece ningún nombre.",
+  "En noviembre recibió a más de 40 universidades para su prepa; a dónde llegan sus egresados no se publica.",
+  "Tiene recorrido 360° y un Open House de prepa: la admisión existe, falta que cuente lo que el colegio produce."
+ ],
+ "offer": {
+  "h2": "Museografía permanente<br>y laboratorio en su jornada",
+  "intro": "Su open house ya existe. Proponemos dos piezas para que cuente lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "05",
+    "title": "Museografía permanente",
+    "text": "Una sala en el plantel con el trabajo real de sus alumnos y su historia desde 1953, convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su open house."
+   },
+   {
+    "n": "02",
+    "title": "Laboratorio dentro de su jornada",
+    "text": "Un reto de 90 a 120 minutos que padres e hijos resuelven en equipo dentro de su open house. wmn/nd diseña y facilita la dinámica; el colegio observa y evalúa."
+   }
+  ]
+ }
+}

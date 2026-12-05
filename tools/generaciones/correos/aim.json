@@ -1,0 +1,33 @@
+{
+ "page": "colegios-aim",
+ "ficha": "ficha-aim-9dc34fbb",
+ "score": 45,
+ "name": {
+  "label": "American Institute of Monterrey",
+  "en": "el American Institute of Monterrey",
+  "sentence": "el American Institute of Monterrey",
+  "con": "con el American Institute of Monterrey",
+  "a": "al American Institute of Monterrey"
+ },
+ "observations": [
+  "Fundado en 1968 en una casa colonial del centro de Monterrey: su historia está en Sobre nosotros.",
+  "Publica las universidades que aceptaron a sus alumnos de 2020 a 2026.",
+  "Hace sesiones informativas en grupos pequeños y publica sus cuotas: la admisión está resuelta; falta que cuente lo que el colegio produce."
+ ],
+ "offer": {
+  "h2": "Museografía permanente<br>y laboratorio en su jornada",
+  "intro": "Sus sesiones informativas ya existen. Proponemos dos piezas para que cuenten lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "05",
+    "title": "Museografía permanente",
+    "text": "Una sala en el campus con el trabajo real de sus alumnos y su historia desde 1968, convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su sesión informativa."
+   },
+   {
+    "n": "02",
+    "title": "Laboratorio dentro de su jornada",
+    "text": "Un reto de 90 a 120 minutos que padres e hijos resuelven en equipo dentro de su sesión informativa. wmn/nd diseña y facilita la dinámica; el colegio observa y evalúa."
+   }
+  ]
+ }
+}

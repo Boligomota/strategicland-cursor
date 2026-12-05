@@ -105,6 +105,36 @@ function enviarDurkheim() {
   enviarColegio_('colegios-durkheim', 'dnp@inglesdurkheim.edu.mx', asuntoColegio_('Colegio Inglés Durkheim'));
 }
 
+// ─── Generaciones 2026 · colegios (tanda 2) ─────────────────────────────
+function probarTanda2() {
+  const yo = 'juanluis.contreras@gmail.com';
+  enviarColegio_('colegios-aim', yo, asuntoColegio_('American Institute of Monterrey'));
+  enviarColegio_('colegios-anglia', yo, asuntoColegio_('Anglia Institute'));
+  enviarColegio_('colegios-ccm-contadero', yo, asuntoColegio_('Colegio Ciudad de México · Contadero'));
+  enviarColegio_('colegios-ccm-polanco', yo, asuntoColegio_('Colegio Ciudad de México · Polanco'));
+  enviarColegio_('colegios-madrid', yo, asuntoColegio_('Colegio Madrid'));
+}
+
+function enviarAIM() {
+  enviarColegio_('colegios-aim', 'escolar.hs.aps@aim.edu.mx, escolar.ms.aps@aim.edu.mx', asuntoColegio_('American Institute of Monterrey'));
+}
+
+function enviarAnglia() {
+  enviarColegio_('colegios-anglia', 'welcome@anglia.edu.mx', asuntoColegio_('Anglia Institute'));
+}
+
+function enviarCCMContadero() {
+  enviarColegio_('colegios-ccm-contadero', 'pr.cont@colegiociudad.edu.mx', asuntoColegio_('Colegio Ciudad de México · Contadero'));
+}
+
+function enviarCCMPolanco() {
+  enviarColegio_('colegios-ccm-polanco', 'pr.polanco@colegiociudad.edu.mx', asuntoColegio_('Colegio Ciudad de México · Polanco'));
+}
+
+function enviarMadrid() {
+  enviarColegio_('colegios-madrid', 'admisiones@colmadrid.edu.mx', asuntoColegio_('Colegio Madrid'));
+}
+
 function enviarColegio_(pagina, para, asunto) {
   const url = 'https://wemakenoisenotdigital.com/' + pagina + '.html';
   const res = UrlFetchApp.fetch(url + '?v=' + Date.now(), { muteHttpExceptions: true });
