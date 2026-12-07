@@ -156,6 +156,26 @@ function enviarDiez() {
   enviarMadrid();
 }
 
+// ─── Revisión de envíos y rebotes (corre en la cuenta pulse@) ───────────
+// No envía nada: lista lo enviado hoy y cualquier rebote de los últimos 2 días.
+function revisarRebotes() {
+  const enviados = GmailApp.search('in:sent subject:"Generaciones 2026" newer_than:1d');
+  Logger.log('Enviados hoy con asunto Generaciones 2026: ' + enviados.length);
+  enviados.forEach(function (h) {
+    const m = h.getMessages()[0];
+    Logger.log('  → ' + m.getTo() + ' · ' + m.getDate());
+  });
+  const rebotes = GmailApp.search('newer_than:2d (from:mailer-daemon OR from:postmaster OR subject:"Delivery Status Notification" OR subject:Undeliverable OR subject:"no se pudo entregar" OR subject:"No se ha podido entregar")');
+  Logger.log('Rebotes encontrados: ' + rebotes.length);
+  rebotes.forEach(function (h) {
+    const m = h.getMessages()[0];
+    const cuerpo = m.getPlainBody();
+    const dir = (cuerpo.match(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g) || [])
+      .filter(function (d) { return d.indexOf('wemakenoisenotdigital.com') === -1 && d.indexOf('google') === -1; });
+    Logger.log('  ✕ ' + m.getSubject() + ' · ' + m.getDate() + ' · ' + (dir.length ? dir.join(', ') : 'sin dirección legible'));
+  });
+}
+
 function enviarColegio_(pagina, para, asunto) {
   const url = 'https://wemakenoisenotdigital.com/' + pagina + '.html';
   const res = UrlFetchApp.fetch(url + '?v=' + Date.now(), { muteHttpExceptions: true });
