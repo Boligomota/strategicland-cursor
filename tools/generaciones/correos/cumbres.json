@@ -1,0 +1,33 @@
+{
+ "page": "colegios-cumbres",
+ "ficha": "ficha-cumbres-9040e32a",
+ "score": 50,
+ "name": {
+  "label": "Cumbres International School México",
+  "en": "Cumbres International School México",
+  "sentence": "Cumbres International School México",
+  "con": "con Cumbres International School México",
+  "a": "a Cumbres International School México"
+ },
+ "observations": [
+  "En Facebook publica el Egg Drop Challenge de Física de secundaria: un huevo que sobrevive una caída libre de 7 metros. Ese trabajo no llega a la página de admisiones.",
+  "Sus 70 años son los del modelo de la red Semper Altius; no encontramos la historia propia del plantel.",
+  "Tiene recorrido virtual y visita con cita; no encontramos una jornada de admisión con fecha."
+ ],
+ "offer": {
+  "h2": "Jornada de admisión<br>y museografía permanente",
+  "intro": "Hoy cada familia conoce el colegio en una visita por cita. Proponemos dos piezas para que más familias vean lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "01",
+    "title": "Diseño de jornada",
+    "text": "La jornada de admisión como experiencia completa, de la invitación al seguimiento, con microclases impartidas por sus maestros. wmn/nd diseña la experiencia; la pedagogía es del colegio."
+   },
+   {
+    "n": "05",
+    "title": "Museografía permanente",
+    "text": "Una sala en el plantel con el trabajo real de sus alumnos y la historia del plantel, convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su jornada."
+   }
+  ]
+ }
+}

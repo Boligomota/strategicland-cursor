@@ -1,0 +1,33 @@
+{
+ "page": "colegios-euro-sur",
+ "ficha": "ficha-euro-sur-dbb1b1fe",
+ "score": 50,
+ "name": {
+  "label": "Euroamerican Sur",
+  "en": "Euroamerican Sur",
+  "sentence": "Euroamerican Sur",
+  "con": "con Euroamerican Sur",
+  "a": "a Euroamerican Sur"
+ },
+ "observations": [
+  "Su exalumno Leonardo Pérez encabeza una iniciativa de servicio comunitario; hoy se cuenta en Instagram.",
+  "Publica testimonios de exalumnos; no encontramos la historia ni el año de fundación del plantel.",
+  "Hizo open house en noviembre de 2025: la admisión existe, falta que cuente lo que el colegio produce."
+ ],
+ "offer": {
+  "h2": "Museografía permanente<br>y laboratorio en su jornada",
+  "intro": "Su open house ya existe. Proponemos dos piezas para que cuente lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "05",
+    "title": "Museografía permanente",
+    "text": "Una sala en el plantel con el trabajo real de sus alumnos y la historia del plantel, convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su open house."
+   },
+   {
+    "n": "02",
+    "title": "Laboratorio dentro de su jornada",
+    "text": "Un reto de 90 a 120 minutos que padres e hijos resuelven en equipo dentro de su open house. wmn/nd diseña y facilita la dinámica; el colegio observa y evalúa."
+   }
+  ]
+ }
+}

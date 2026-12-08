@@ -1,0 +1,33 @@
+{
+ "page": "colegios-euro-valle",
+ "ficha": "ficha-euro-valle-dfc2820c",
+ "score": 82,
+ "name": {
+  "label": "Euroamerican Valle",
+  "en": "Euroamerican Valle",
+  "sentence": "Euroamerican Valle",
+  "con": "con Euroamerican Valle",
+  "a": "a Euroamerican Valle"
+ },
+ "observations": [
+  "Cada diciembre sus exalumnos regresan a una posada con sus maestros.",
+  "Publica sus becas de preparatoria por generación, 2025 y 2026.",
+  "Hace open house de admisión, como el del 20 de enero de 2026: la admisión existe, falta que cuente lo que el colegio produce."
+ ],
+ "offer": {
+  "h2": "Museografía permanente<br>y laboratorio en su jornada",
+  "intro": "Su open house ya existe. Proponemos dos piezas para que cuente lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "05",
+    "title": "Museografía permanente",
+    "text": "Una sala en el plantel con el trabajo real de sus alumnos y su historia desde 2003, convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su open house."
+   },
+   {
+    "n": "02",
+    "title": "Laboratorio dentro de su jornada",
+    "text": "Un reto de 90 a 120 minutos que padres e hijos resuelven en equipo dentro de su open house. wmn/nd diseña y facilita la dinámica; el colegio observa y evalúa."
+   }
+  ]
+ }
+}

@@ -156,6 +156,58 @@ function enviarDiez() {
   enviarMadrid();
 }
 
+// ─── Generaciones 2026 · colegios (tanda 3) ─────────────────────────────
+// Prueba: los 7 a tu correo, desde pulse@
+function probarTanda3() {
+  const yo = 'juanluis.contreras@gmail.com';
+  enviarColegio_('colegios-cumbres', yo, asuntoColegio_('Cumbres International School México'));
+  enviarColegio_('colegios-heraldos', yo, asuntoColegio_('Colegio Heraldos de México'));
+  enviarColegio_('colegios-highlands', yo, asuntoColegio_('Highlands International School México'));
+  enviarColegio_('colegios-inhumyc', yo, asuntoColegio_('Inhumyc'));
+  enviarColegio_('colegios-euro-valle', yo, asuntoColegio_('Euroamerican Valle'));
+  enviarColegio_('colegios-euro-campestre', yo, asuntoColegio_('Euroamerican Campestre'));
+  enviarColegio_('colegios-euro-sur', yo, asuntoColegio_('Euroamerican Sur'));
+}
+
+function enviarCumbres() {
+  enviarColegio_('colegios-cumbres', 'admisiones@cumbresmexico.com', asuntoColegio_('Cumbres International School México'));
+}
+
+function enviarHeraldos() {
+  enviarColegio_('colegios-heraldos', 'informes@hdm.edu.mx', asuntoColegio_('Colegio Heraldos de México'));
+}
+
+function enviarHighlands() {
+  enviarColegio_('colegios-highlands', 'school@highlands.edu.mx', asuntoColegio_('Highlands International School México'));
+}
+
+function enviarInhumyc() {
+  enviarColegio_('colegios-inhumyc', 'admisiones@inhumyc.edu.mx', asuntoColegio_('Inhumyc'));
+}
+
+function enviarEuroValle() {
+  enviarColegio_('colegios-euro-valle', 'dcavazos@euroamericano.edu.mx', asuntoColegio_('Euroamerican Valle'));
+}
+
+function enviarEuroCampestre() {
+  enviarColegio_('colegios-euro-campestre', 'admisiones@eurocampestre.edu.mx', asuntoColegio_('Euroamerican Campestre'));
+}
+
+function enviarEuroSur() {
+  enviarColegio_('colegios-euro-sur', 'register@euroamericanosur.edu.mx', asuntoColegio_('Euroamerican Sur'));
+}
+
+// Envío real: los 7 de la tanda 3 en una sola ejecución
+function enviarTanda3() {
+  enviarCumbres();
+  enviarHeraldos();
+  enviarHighlands();
+  enviarInhumyc();
+  enviarEuroValle();
+  enviarEuroCampestre();
+  enviarEuroSur();
+}
+
 // ─── Revisión de envíos y rebotes (corre en la cuenta pulse@) ───────────
 // No envía nada: lista lo enviado hoy y cualquier rebote de los últimos 2 días.
 function revisarRebotes() {

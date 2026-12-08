@@ -1,0 +1,33 @@
+{
+ "page": "colegios-inhumyc",
+ "ficha": "ficha-inhumyc-5fca1d51",
+ "score": 68,
+ "name": {
+  "label": "Inhumyc",
+  "en": "Inhumyc",
+  "sentence": "Inhumyc",
+  "con": "con Inhumyc",
+  "a": "a Inhumyc"
+ },
+ "observations": [
+  "Sus exalumnos regresan a hablar con la nueva generación y al Desayuno SuperNova; hoy eso se cuenta en Instagram.",
+  "Publica la revista COMUNHYCANDO con reseñas de sus eventos.",
+  "Tiene recorrido 360; no encontramos una jornada de admisión con fecha."
+ ],
+ "offer": {
+  "h2": "Jornada de admisión<br>y museografía permanente",
+  "intro": "Hoy la familia conoce el colegio con su recorrido 360. Proponemos dos piezas para que más familias vean lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "01",
+    "title": "Diseño de jornada",
+    "text": "La jornada de admisión como experiencia completa, de la invitación al seguimiento, con microclases impartidas por sus maestros. wmn/nd diseña la experiencia; la pedagogía es del colegio."
+   },
+   {
+    "n": "05",
+    "title": "Museografía permanente",
+    "text": "Una sala en el plantel con el trabajo real de sus alumnos y la voz de sus exalumnos, convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su jornada."
+   }
+  ]
+ }
+}

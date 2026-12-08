@@ -1,0 +1,33 @@
+{
+ "page": "colegios-highlands",
+ "ficha": "ficha-highlands-6eae150e",
+ "score": 55,
+ "name": {
+  "label": "Highlands International School México",
+  "en": "Highlands International School México",
+  "sentence": "Highlands International School México",
+  "con": "con Highlands International School México",
+  "a": "a Highlands International School México"
+ },
+ "observations": [
+  "Sus alumnos de 9.º organizaron un panel con exalumnos, según Instagram; la página Alumni del sitio da error.",
+  "Publica noticias recientes, como «A Musical World Cup» de octubre de 2026.",
+  "Cada familia conoce el colegio en una cita, presencial o en línea; no encontramos recorrido virtual."
+ ],
+ "offer": {
+  "h2": "Jornada de admisión<br>y recorrido virtual",
+  "intro": "Hoy cada familia conoce el colegio en una cita, presencial o en línea. Proponemos dos piezas para que más familias vean lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "01",
+    "title": "Diseño de jornada",
+    "text": "La jornada de admisión como experiencia completa, de la invitación al seguimiento, con microclases impartidas por sus maestros. wmn/nd diseña la experiencia; la pedagogía es del colegio."
+   },
+   {
+    "n": "03",
+    "title": "Recorrido virtual",
+    "text": "El plantel en línea, con el mismo guion de la jornada y conectado al registro. Lo ve la familia que no puede ir, antes de pedir su cita."
+   }
+  ]
+ }
+}

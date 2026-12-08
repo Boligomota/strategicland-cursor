@@ -1,0 +1,33 @@
+{
+ "page": "colegios-euro-campestre",
+ "ficha": "ficha-euro-campestre-7f450536",
+ "score": 77,
+ "name": {
+  "label": "Euroamerican Campestre",
+  "en": "Euroamerican Campestre",
+  "sentence": "Euroamerican Campestre",
+  "con": "con Euroamerican Campestre",
+  "a": "a Euroamerican Campestre"
+ },
+ "observations": [
+  "Su primera STEAM-Maker Fair de secundaria, con jueces de fuera, fue en enero de 2026.",
+  "Un exalumno, Federico, estuvo entre los 30 reconocidos del estado en mayo de 2026.",
+  "Publica tres sesiones informativas por ciclo y sus costos: la admisión existe, falta que cuente lo que el colegio produce."
+ ],
+ "offer": {
+  "h2": "Museografía permanente<br>y laboratorio en su jornada",
+  "intro": "Su open house ya existe. Proponemos dos piezas para que cuente lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "05",
+    "title": "Museografía permanente",
+    "text": "Una sala en el plantel con el trabajo real de sus alumnos y su historia, de la primera generación de 2024 a hoy, convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su open house."
+   },
+   {
+    "n": "02",
+    "title": "Laboratorio dentro de su jornada",
+    "text": "Un reto de 90 a 120 minutos que padres e hijos resuelven en equipo dentro de su open house. wmn/nd diseña y facilita la dinámica; el colegio observa y evalúa."
+   }
+  ]
+ }
+}

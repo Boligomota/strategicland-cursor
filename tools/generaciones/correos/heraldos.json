@@ -1,0 +1,33 @@
+{
+ "page": "colegios-heraldos",
+ "ficha": "ficha-heraldos-6c7d1e3e",
+ "score": 45,
+ "name": {
+  "label": "Colegio Heraldos de México",
+  "en": "el Colegio Heraldos de México",
+  "sentence": "el Colegio Heraldos de México",
+  "con": "con el Colegio Heraldos de México",
+  "a": "al Colegio Heraldos de México"
+ },
+ "observations": [
+  "Sus alumnos compiten en Turkey in Disguise, con un finalista por salón; hoy ese trabajo solo se cuenta en Facebook.",
+  "Tiene registro de exalumnos en su sitio; no encontramos su historia ni su año de fundación.",
+  "Hace open house en noviembre y en marzo: la admisión existe, falta que cuente lo que el colegio produce."
+ ],
+ "offer": {
+  "h2": "Museografía permanente<br>y laboratorio en su jornada",
+  "intro": "Su open house ya existe. Proponemos dos piezas para que cuente lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "05",
+    "title": "Museografía permanente",
+    "text": "Una sala en el plantel con el trabajo real de sus alumnos y la historia del colegio, convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su open house."
+   },
+   {
+    "n": "02",
+    "title": "Laboratorio dentro de su jornada",
+    "text": "Un reto de 90 a 120 minutos que padres e hijos resuelven en equipo dentro de su open house. wmn/nd diseña y facilita la dinámica; el colegio observa y evalúa."
+   }
+  ]
+ }
+}
