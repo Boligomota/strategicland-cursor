@@ -208,6 +208,46 @@ function enviarTanda3() {
   enviarEuroSur();
 }
 
+// ─── Generaciones 2026 · colegios (tanda 4) ─────────────────────────────
+// Prueba: los 5 a tu correo, desde pulse@
+function probarTanda4() {
+  const yo = 'juanluis.contreras@gmail.com';
+  enviarColegio_('colegios-irish', yo, asuntoColegio_('Irish Institute México'));
+  enviarColegio_('colegios-lfm', yo, asuntoColegio_('Liceo Franco-Mexicano'));
+  enviarColegio_('colegios-nc-celaya', yo, asuntoColegio_('Colegio Nuevo Continente Celaya'));
+  enviarColegio_('colegios-nc-juriquilla', yo, asuntoColegio_('Colegio Nuevo Continente Juriquilla'));
+  enviarColegio_('colegios-nc-leon', yo, asuntoColegio_('Colegio Nuevo Continente León'));
+}
+
+function enviarIrish() {
+  enviarColegio_('colegios-irish', 'kpacheco@irishmexico.com', asuntoColegio_('Irish Institute México'));
+}
+
+function enviarLFM() {
+  enviarColegio_('colegios-lfm', 'info@lfm.edu.mx', asuntoColegio_('Liceo Franco-Mexicano'));
+}
+
+function enviarNCCelaya() {
+  enviarColegio_('colegios-nc-celaya', 'celaya@nuevocontinentecelaya.edu.mx', asuntoColegio_('Colegio Nuevo Continente Celaya'));
+}
+
+function enviarNCJuriquilla() {
+  enviarColegio_('colegios-nc-juriquilla', 'juriquilla@nuevocontinentejuriquilla.edu.mx', asuntoColegio_('Colegio Nuevo Continente Juriquilla'));
+}
+
+function enviarNCLeon() {
+  enviarColegio_('colegios-nc-leon', 'contacto@nuevocontinenteleon.edu.mx', asuntoColegio_('Colegio Nuevo Continente León'));
+}
+
+// Envío real: los 5 de la tanda 4 en una sola ejecución
+function enviarTanda4() {
+  enviarIrish();
+  enviarLFM();
+  enviarNCCelaya();
+  enviarNCJuriquilla();
+  enviarNCLeon();
+}
+
 // ─── Revisión de envíos y rebotes (corre en la cuenta pulse@) ───────────
 // No envía nada: lista lo enviado hoy y cualquier rebote de los últimos 2 días.
 function revisarRebotes() {

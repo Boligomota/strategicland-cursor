@@ -1,0 +1,33 @@
+{
+ "page": "colegios-lfm",
+ "ficha": "ficha-lfm-2b4e1021",
+ "score": 60,
+ "name": {
+  "label": "Liceo Franco-Mexicano",
+  "en": "el Liceo Franco-Mexicano",
+  "sentence": "el Liceo Franco-Mexicano",
+  "con": "con el Liceo Franco-Mexicano",
+  "a": "al Liceo Franco-Mexicano"
+ },
+ "observations": [
+  "Su sección de historia cuenta la fundación de 1937 y el edificio de Vladimir Kaspé, inaugurado en 1950.",
+  "Su Fiesta de las Artes de abril de 2026 reunió más de 60 proyectos de alumnos, con puertas abiertas al público.",
+  "Publica sus tarifas y agenda visitas; no encontramos recorrido virtual ni una jornada de admisión con fecha."
+ ],
+ "offer": {
+  "h2": "Jornada de admisión<br>y recorrido virtual",
+  "intro": "Hoy cada familia conoce el colegio en una visita por cita. Proponemos dos piezas para que más familias vean lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "01",
+    "title": "Diseño de jornada",
+    "text": "La jornada de admisión como experiencia completa, de la invitación al seguimiento, con microclases impartidas por sus maestros. wmn/nd diseña la experiencia; la pedagogía es del colegio."
+   },
+   {
+    "n": "03",
+    "title": "Recorrido virtual",
+    "text": "El plantel en línea, con el mismo guion de la jornada y conectado al registro. Lo ve la familia que no puede ir, antes de pedir su visita."
+   }
+  ]
+ }
+}

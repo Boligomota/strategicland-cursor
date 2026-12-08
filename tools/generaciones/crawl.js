@@ -10,7 +10,7 @@ const fs = require('fs'), path = require('path');
 const [key, start, maxArg, scope] = process.argv.slice(2);
 const MAX = parseInt(maxArg || '30', 10);
 const OUT = path.join(__dirname, 'fichas', 'evidencia', key);
-const PRIORITY = /admis|inscrip|nosotros|quienes|qui[eé]nes|historia|history|about|egresad|exalumn|alumni|noticia|news|blog|galer|tour|recorrido|virtual|costo|colegiatura|cuota|tuition|modelo|proyecto|vida|comunidad|aniversario|revista|anuario|informe|open|puertas/i;
+const PRIORITY = /conoc|historia|trayectoria|fundad|admis|inscrip|nosotros|quienes|qui[eé]nes|historia|history|about|egresad|exalumn|alumni|noticia|news|blog|galer|tour|recorrido|virtual|costo|colegiatura|cuota|tuition|modelo|proyecto|vida|comunidad|aniversario|revista|anuario|informe|open|puertas/i;
 const SKIP = /application-form|enquiry|\/form|\/login|\/cart|\.(pdf|jpe?g|png|webp|svg|zip|docx?|xlsx?|mp4)(\?|$)|aviso|privacidad|privacy|wp-login|mailto:|tel:|whatsapp|facebook|instagram|youtube|linkedin|twitter|tiktok/i;
 
 (async () => {
@@ -36,7 +36,7 @@ const SKIP = /application-form|enquiry|\/form|\/login|\/cart|\.(pdf|jpe?g|png|we
     index.push({ n, url: final, title, status: res ? res.status() : null, chars: text.length });
     const links = await page.evaluate(() => [...document.querySelectorAll('a[href]')].map(a => ({ href: a.href, t: (a.innerText || '').trim() })));
     const fresh = links.filter(l => inScope(l.href) && !SKIP.test(l.href))
-      .map(l => ({ u: l.href.split('#')[0].split('?')[0], p: PRIORITY.test(l.href + ' ' + l.t) ? 0 : 1 }))
+      .map(l => ({ u: l.href.split('#')[0].split('?')[0], p: /\/(blog|noticias|news|novedades)\/[^/]+/i.test(l.href) ? 2 : PRIORITY.test(l.href + ' ' + l.t) ? 0 : 1 }))
       .filter(l => !seen.has(l.u) && !queue.includes(l.u));
     fresh.sort((a, b) => a.p - b.p);
     for (const l of fresh) (l.p === 0 ? queue.splice(0, 0, l.u) : queue.push(l.u));

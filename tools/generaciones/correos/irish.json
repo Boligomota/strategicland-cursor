@@ -1,0 +1,33 @@
+{
+ "page": "colegios-irish",
+ "ficha": "ficha-irish-dc796c39",
+ "score": 68,
+ "name": {
+  "label": "Irish Institute México",
+  "en": "el Irish Institute México",
+  "sentence": "el Irish Institute México",
+  "con": "con el Irish Institute México",
+  "a": "al Irish Institute México"
+ },
+ "observations": [
+  "Publica un boletín de egresados con perfiles por generación, de 2024 a mayo de 2026. Esa comunidad vive en la sección Alumni, lejos de la admisión.",
+  "En Instagram cuenta el proyecto de sus alumnos en el Reto Pinion 2026: un filtro con cisterna que capta agua de lluvia.",
+  "Tiene recorrido virtual y sesión informativa a solicitud; no encontramos una jornada de admisión con fecha."
+ ],
+ "offer": {
+  "h2": "Jornada de admisión<br>y museografía permanente",
+  "intro": "Hoy cada familia conoce el colegio en una visita por cita. Proponemos dos piezas para que más familias vean lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "01",
+    "title": "Diseño de jornada",
+    "text": "La jornada de admisión como experiencia completa, de la invitación al seguimiento, con microclases impartidas por sus maestros. wmn/nd diseña la experiencia; la pedagogía es del colegio."
+   },
+   {
+    "n": "05",
+    "title": "Museografía permanente",
+    "text": "Una sala en el plantel con el trabajo real de sus alumnos, sus 60 años de historia y la voz de sus egresados, convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su jornada."
+   }
+  ]
+ }
+}

@@ -45,7 +45,10 @@ def build(d):
     s = one(s, "g/ficha-nc-cdmx-67f3dac1.html", f"g/{d['ficha']}.html")
     s = one(s, "lo que hace único a NC School CDMX:", f"lo que hace único {n['a']}:")
     s = one(s, "wemakenoisenotdigital.com/colegios-nc-cdmx.html", f"wemakenoisenotdigital.com/{d['page']}.html")
-    left = [x for x in ("NC School", "Nuevo Continente", "Guerrero", "ncschool", "67f3dac1") if x in s]
+    rest = s  # strip this school's own strings, then look for leftovers from the NC CDMX base
+    for v in sorted([str(x) for x in n.values()] + d["observations"] + [d["offer"]["intro"]] + [r["text"] for r in d["offer"]["rows"]], key=len, reverse=True):
+        rest = rest.replace(v, "")
+    left = [x for x in ("NC School", "Nuevo Continente", "Guerrero", "ncschool", "67f3dac1") if x in rest]
     if left:
         raise SystemExit(f"{d['page']}: NC strings left: {left}")
     (ROOT / f"{d['page']}.html").write_text(s)

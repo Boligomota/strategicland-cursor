@@ -1,0 +1,33 @@
+{
+ "page": "colegios-nc-celaya",
+ "ficha": "ficha-nc-celaya-78916e6d",
+ "score": 48,
+ "name": {
+  "label": "Colegio Nuevo Continente Celaya",
+  "en": "el Colegio Nuevo Continente Celaya",
+  "sentence": "el Colegio Nuevo Continente Celaya",
+  "con": "con el Colegio Nuevo Continente Celaya",
+  "a": "al Colegio Nuevo Continente Celaya"
+ },
+ "observations": [
+  "Sus alumnos ganaron el primer lugar en el Torneo Mexicano de Física; hoy se cuenta en Instagram y YouTube.",
+  "Tiene un podcast, «Egresados que inspiran», con historias de sus exalumnos.",
+  "Cada familia agenda su visita; no encontramos recorrido virtual ni una jornada de admisión con fecha."
+ ],
+ "offer": {
+  "h2": "Jornada de admisión<br>y recorrido virtual",
+  "intro": "Hoy cada familia agenda su visita por WhatsApp. Proponemos dos piezas para que más familias vean lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "01",
+    "title": "Diseño de jornada",
+    "text": "La jornada de admisión como experiencia completa, de la invitación al seguimiento, con microclases impartidas por sus maestros. wmn/nd diseña la experiencia; la pedagogía es del colegio."
+   },
+   {
+    "n": "03",
+    "title": "Recorrido virtual",
+    "text": "El plantel en línea, con el mismo guion de la jornada y conectado al registro. Lo ve la familia que no puede ir, antes de pedir su visita."
+   }
+  ]
+ }
+}

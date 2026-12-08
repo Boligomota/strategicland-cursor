@@ -1,0 +1,33 @@
+{
+ "page": "colegios-nc-leon",
+ "ficha": "ficha-nc-leon-0bf060cb",
+ "score": 48,
+ "name": {
+  "label": "Colegio Nuevo Continente León",
+  "en": "el Colegio Nuevo Continente León",
+  "sentence": "el Colegio Nuevo Continente León",
+  "con": "con el Colegio Nuevo Continente León",
+  "a": "al Colegio Nuevo Continente León"
+ },
+ "observations": [
+  "En junio de 2026 sus alumnos de secundaria ganaron los tres primeros lugares de un concurso de robótica en la NASA; hoy se cuenta en Instagram.",
+  "Sus exalumnos participan en el día deportivo del colegio; no encontramos una sección que cuente qué hacen.",
+  "Cada familia agenda su visita; no encontramos recorrido virtual ni una jornada de admisión con fecha."
+ ],
+ "offer": {
+  "h2": "Jornada de admisión<br>y recorrido virtual",
+  "intro": "Hoy cada familia agenda su visita por WhatsApp. Proponemos dos piezas para que más familias vean lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "01",
+    "title": "Diseño de jornada",
+    "text": "La jornada de admisión como experiencia completa, de la invitación al seguimiento, con microclases impartidas por sus maestros. wmn/nd diseña la experiencia; la pedagogía es del colegio."
+   },
+   {
+    "n": "03",
+    "title": "Recorrido virtual",
+    "text": "El plantel en línea, con el mismo guion de la jornada y conectado al registro. Lo ve la familia que no puede ir, antes de pedir su visita."
+   }
+  ]
+ }
+}
