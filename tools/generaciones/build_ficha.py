@@ -15,6 +15,28 @@ RUBRIC = json.load(open(os.path.join(HERE, "rubric.json"), encoding="utf-8"))
 MAILBOX = "pulse@wemakenoisenotdigital.com"
 WA = "525514993121"
 
+
+# Fichas are read by the school: channel names only. No account handles, post codes,
+# internal evidence tags, tool names or review-method notes.
+FORBIDDEN = [
+    (r"\[(dato|inferencia|supuesto)[^\]]*\]", "evidence tag"),
+    (r"Juan Luis|Gemini|auditor[ií]a|NotebookLM|Claude", "internal source"),
+    (r"revisad[oa] hasta|\b404\b|sin sesi[oó]n", "review-method note"),
+    (r"\breel\b", "post type"),
+    (r"(?<![A-Za-z0-9])D[A-Za-z0-9_-]{10}(?![A-Za-z0-9_-])", "post code"),
+    (r"(Instagram|Facebook|TikTok|YouTube)\s+@?[a-z0-9_.]*[_.0-9][a-z0-9_.]*", "account handle"),
+    (r"\(@?[a-z0-9]+[_.][a-z0-9_.]+\)", "account handle"),
+    (r"(Instagram|Facebook)\s+[a-z][a-z0-9_.]{3,}:", "account handle"),
+]
+
+def check_public(school):
+    import re
+    texts = [school.get("name", "")] + school.get("findings", []) + school.get("missing", [])
+    texts += [d.get("evidence", "") for d in school["criteria"].values()]
+    bad = [(label, m.group(0)) for t in texts for pat, label in FORBIDDEN for m in re.finditer(pat, t)]
+    if bad:
+        raise SystemExit(f"{school.get('slug')}: not for the school's eyes: {bad}")
+
 def esc(s): return html.escape(str(s or ""))
 
 def score(school):
@@ -100,6 +122,7 @@ def main():
     a = ap.parse_args(); os.makedirs(a.out, exist_ok=True)
     for f in a.files:
         s = json.load(open(f, encoding="utf-8"))
+        check_public(s)
         p = os.path.join(a.out, f"ficha-{s['slug']}.html")
         open(p, "w", encoding="utf-8").write(build(s)); print(p, score(s))
 
