@@ -1,7 +1,7 @@
 {
  "page": "colegios-euro-sur",
  "ficha": "ficha-euro-sur-dbb1b1fe",
- "score": 50,
+ "score": 55,
  "name": {
   "label": "Euroamerican Sur",
   "en": "Euroamerican Sur",
@@ -11,7 +11,7 @@
  },
  "observations": [
   "Su exalumno Leonardo Pérez encabeza una iniciativa de servicio comunitario; hoy se cuenta en Instagram.",
-  "Publica testimonios de exalumnos; no encontramos la historia ni el año de fundación del plantel.",
+  "Publica testimonios de exalumnos y más de dos décadas con inmersión en inglés; no encontramos una sección que cuente esa historia.",
   "Hizo open house en noviembre de 2025: la admisión existe, falta que cuente lo que el colegio produce."
  ],
  "offer": {
@@ -21,7 +21,7 @@
    {
     "n": "05",
     "title": "Museografía permanente",
-    "text": "Una sala en el plantel con el trabajo real de sus alumnos y la historia del plantel, convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su open house."
+    "text": "Una sala en el plantel con el trabajo real de sus alumnos y sus más de dos décadas de historia, convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su open house."
    },
    {
     "n": "02",

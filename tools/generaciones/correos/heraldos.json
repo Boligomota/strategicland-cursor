@@ -1,7 +1,7 @@
 {
  "page": "colegios-heraldos",
  "ficha": "ficha-heraldos-6c7d1e3e",
- "score": 45,
+ "score": 50,
  "name": {
   "label": "Colegio Heraldos de México",
   "en": "el Colegio Heraldos de México",
@@ -11,7 +11,7 @@
  },
  "observations": [
   "Sus alumnos compiten en Turkey in Disguise, con un finalista por salón; hoy ese trabajo solo se cuenta en Facebook.",
-  "Tiene registro de exalumnos en su sitio; no encontramos su historia ni su año de fundación.",
+  "Inició en enero de 1972 y en Facebook publicó el video de su 50 aniversario; esa historia no tiene una sección en su sitio.",
   "Hace open house en noviembre y en marzo: la admisión existe, falta que cuente lo que el colegio produce."
  ],
  "offer": {
@@ -21,7 +21,7 @@
    {
     "n": "05",
     "title": "Museografía permanente",
-    "text": "Una sala en el plantel con el trabajo real de sus alumnos y la historia del colegio, convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su open house."
+    "text": "Una sala en el plantel con el trabajo real de sus alumnos y su historia desde 1972, convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su open house."
    },
    {
     "n": "02",
