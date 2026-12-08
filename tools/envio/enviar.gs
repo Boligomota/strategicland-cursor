@@ -220,7 +220,7 @@ function probarTanda4() {
 }
 
 function enviarIrish() {
-  enviarColegio_('colegios-irish', 'kpacheco@irishmexico.com', asuntoColegio_('Irish Institute México'));
+  enviarColegio_('colegios-irish', 'kpacheco@irishmexico.com, admisiones@irishmexico.com', asuntoColegio_('Irish Institute México'));
 }
 
 function enviarLFM() {
@@ -232,7 +232,7 @@ function enviarNCCelaya() {
 }
 
 function enviarNCJuriquilla() {
-  enviarColegio_('colegios-nc-juriquilla', 'juriquilla@nuevocontinentejuriquilla.edu.mx', asuntoColegio_('Colegio Nuevo Continente Juriquilla'));
+  enviarColegio_('colegios-nc-juriquilla', 'juriquilla@nuevocontinentejuriquilla.edu.mx, informesncj@nuevocontinentequeretaro.edu.mx', asuntoColegio_('Colegio Nuevo Continente Juriquilla'));
 }
 
 function enviarNCLeon() {
