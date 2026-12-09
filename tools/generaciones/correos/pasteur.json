@@ -1,0 +1,31 @@
+{
+ "page": "colegios-frances-pasteur",
+ "ligero": true,
+ "name": {
+  "label": "Colegio Francés Pasteur",
+  "en": "el Colegio Francés Pasteur",
+  "sentence": "el Colegio Francés Pasteur",
+  "con": "con el Colegio Francés Pasteur",
+  "a": "al Colegio Francés Pasteur"
+ },
+ "observations": [
+  "Su sitio cuenta 113 años al servicio de la educación, tiene página de historia y su preparatoria está incorporada a la UNAM desde 1959.",
+  "Hoy la admisión se resuelve por correo y teléfono con cada sección. No encontramos en su sitio, Instagram ni Facebook una jornada de admisión con fecha ni un recorrido virtual."
+ ],
+ "offer": {
+  "h2": "Jornada de admisión<br>y recorrido virtual",
+  "intro": "Hoy una familia pide informes por teléfono o correo. Proponemos dos piezas para que más familias vean lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "01",
+    "title": "Diseño de jornada",
+    "text": "La jornada de admisión como experiencia completa, de la invitación al seguimiento, con microclases impartidas por sus maestros. wmn/nd diseña la experiencia; la pedagogía es del colegio."
+   },
+   {
+    "n": "03",
+    "title": "Recorrido virtual",
+    "text": "El plantel en línea, con el mismo guion de la jornada y conectado al registro. Lo ve la familia que no puede ir, antes de pedir su visita."
+   }
+  ]
+ }
+}
