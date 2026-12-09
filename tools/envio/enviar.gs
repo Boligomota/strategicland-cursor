@@ -370,7 +370,7 @@ function enviarEstandar1() {
 }
 
 const ESTANDAR_2 = [
-  ['colegios-escuela-continental', 'luzlopez@escuelacontinental.edu.mx, admisiones@escuelacontinental.edu.mx', 'Escuela Continental'],
+  ['colegios-escuela-continental', 'luzlopez@escuelacontinental.edu.mx, contacte@escuelacontinental.edu.mx, admisiones@escuelacontinental.edu.mx', 'Escuela Continental'],
   ['colegios-frances-pasteur', 'primariacfp@colegiofrancespasteur.edu.mx', 'Colegio Francés Pasteur'],
   ['colegios-franco-espanol', 'info@cfe.edu.mx, luis.nunez@cfe.edu.mx', 'Colegio Franco Español'],
   ['colegios-santacruz', 'administracion@santacruz.com.mx', 'Colegio Ing. Armando I. Santacruz'],
