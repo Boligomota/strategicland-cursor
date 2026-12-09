@@ -248,6 +248,46 @@ function enviarTanda4() {
   enviarNCLeon();
 }
 
+// ─── Generaciones 2026 · colegios (tanda 5) ─────────────────────────────
+// Prueba: los 5 a tu correo, desde pulse@
+function probarTanda5() {
+  const yo = 'juanluis.contreras@gmail.com';
+  enviarColegio_('colegios-nc-queretaro', yo, asuntoColegio_('Colegio Nuevo Continente Querétaro'));
+  enviarColegio_('colegios-peterson', yo, asuntoColegio_('Peterson School'));
+  enviarColegio_('colegios-suizo', yo, asuntoColegio_('Colegio Suizo de México'));
+  enviarColegio_('colegios-ce-morelos', yo, asuntoColegio_('Centro Educativo Morelos'));
+  enviarColegio_('colegios-cipres', yo, asuntoColegio_('Colegio Ciprés'));
+}
+
+function enviarNCQueretaro() {
+  enviarColegio_('colegios-nc-queretaro', 'contacto@nuevocontinentequeretaro.edu.mx', asuntoColegio_('Colegio Nuevo Continente Querétaro'));
+}
+
+function enviarPeterson() {
+  enviarColegio_('colegios-peterson', 'comunicadoscuajimalpa@peterson.mx, admisiones_cuajimalpa@peterson.mx', asuntoColegio_('Peterson School'));
+}
+
+function enviarSuizo() {
+  enviarColegio_('colegios-suizo', 'cdmx.info@csm.edu.mx', asuntoColegio_('Colegio Suizo de México'));
+}
+
+function enviarCEMorelos() {
+  enviarColegio_('colegios-ce-morelos', 'informes@cemorelos.edu.mx', asuntoColegio_('Centro Educativo Morelos'));
+}
+
+function enviarCipres() {
+  enviarColegio_('colegios-cipres', 'lourdes.munoz@colegiocipres.edu.mx, nelly.delgado@colegiocipres.edu.mx, norma.delgado@colegiocipres.edu.mx', asuntoColegio_('Colegio Ciprés'));
+}
+
+// Envío real: los 5 de la tanda 5 en una sola ejecución
+function enviarTanda5() {
+  enviarNCQueretaro();
+  enviarPeterson();
+  enviarSuizo();
+  enviarCEMorelos();
+  enviarCipres();
+}
+
 // ─── Revisión de envíos y rebotes (corre en la cuenta pulse@) ───────────
 // No envía nada: lista lo enviado hoy y cualquier rebote de los últimos 2 días.
 function revisarRebotes() {

@@ -1,0 +1,33 @@
+{
+ "page": "colegios-peterson",
+ "ficha": "ficha-peterson-f212db9e",
+ "score": 63,
+ "name": {
+  "label": "Peterson School",
+  "en": "Peterson School",
+  "sentence": "Peterson School",
+  "con": "con Peterson School",
+  "a": "a Peterson School"
+ },
+ "observations": [
+  "Sus alumnos de 3.º de preparatoria presentaron sus proyectos finales a familias y maestros en la Gala Night; hoy eso se cuenta en Instagram.",
+  "Tiene una cuenta de exalumnos en Instagram y un portal para la comunidad.",
+  "Cumple 60 años en 2026 y tiene recorrido virtual; no encontramos una jornada de admisión con fecha."
+ ],
+ "offer": {
+  "h2": "Jornada de admisión<br>y museografía permanente",
+  "intro": "Hoy cada familia conoce el colegio en una visita al campus. Proponemos dos piezas para que más familias vean lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "01",
+    "title": "Diseño de jornada",
+    "text": "La jornada de admisión como experiencia completa, de la invitación al seguimiento, con microclases impartidas por sus maestros. wmn/nd diseña la experiencia; la pedagogía es del colegio."
+   },
+   {
+    "n": "05",
+    "title": "Museografía permanente",
+    "text": "Una sala en el plantel con el trabajo real de sus alumnos, sus 60 años de historia y la voz de sus exalumnos, convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su jornada."
+   }
+  ]
+ }
+}

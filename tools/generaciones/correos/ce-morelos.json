@@ -1,0 +1,33 @@
+{
+ "page": "colegios-ce-morelos",
+ "ficha": "ficha-ce-morelos-924f65ab",
+ "score": 60,
+ "name": {
+  "label": "Centro Educativo Morelos",
+  "en": "el Centro Educativo Morelos",
+  "sentence": "el Centro Educativo Morelos",
+  "con": "con el Centro Educativo Morelos",
+  "a": "al Centro Educativo Morelos"
+ },
+ "observations": [
+  "Publica en Instagram una serie de testimonios de exalumnos que cuentan qué se llevaron del colegio.",
+  "Edita la revista «El Sol sale para todos» y cumple 65 años en 2026.",
+  "Tiene recorrido virtual y cita por WhatsApp; no encontramos una jornada de admisión con fecha."
+ ],
+ "offer": {
+  "h2": "Jornada de admisión<br>y museografía permanente",
+  "intro": "Hoy cada familia agenda su cita por WhatsApp. Proponemos dos piezas para que más familias vean lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "01",
+    "title": "Diseño de jornada",
+    "text": "La jornada de admisión como experiencia completa, de la invitación al seguimiento, con microclases impartidas por sus maestros. wmn/nd diseña la experiencia; la pedagogía es del colegio."
+   },
+   {
+    "n": "05",
+    "title": "Museografía permanente",
+    "text": "Una sala en el plantel con el trabajo real de sus alumnos, sus 65 años de historia y la voz de sus exalumnos, convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su jornada."
+   }
+  ]
+ }
+}

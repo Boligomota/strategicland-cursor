@@ -1,0 +1,33 @@
+{
+ "page": "colegios-suizo",
+ "ficha": "ficha-suizo-40184f68",
+ "score": 73,
+ "name": {
+  "label": "Colegio Suizo de México",
+  "en": "el Colegio Suizo de México",
+  "sentence": "el Colegio Suizo de México",
+  "con": "con el Colegio Suizo de México",
+  "a": "al Colegio Suizo de México"
+ },
+ "observations": [
+  "En su 60 aniversario abrió la cápsula del tiempo que guardó en el 50.",
+  "Publica su boletín desde 2013; el número 93 es de diciembre de 2026.",
+  "Fija juntas informativas con fecha para el ciclo 2027-2028: la admisión existe, falta que cuente lo que el colegio produce."
+ ],
+ "offer": {
+  "h2": "Museografía permanente<br>y laboratorio en su jornada",
+  "intro": "Sus juntas informativas ya existen. Proponemos dos piezas para que cuenten lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "05",
+    "title": "Museografía permanente",
+    "text": "Una sala en el plantel con el trabajo real de sus alumnos y su historia desde 1965, convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su junta informativa."
+   },
+   {
+    "n": "02",
+    "title": "Laboratorio dentro de su jornada",
+    "text": "Un reto de 90 a 120 minutos que padres e hijos resuelven en equipo dentro de su junta informativa. wmn/nd diseña y facilita la dinámica; el colegio observa y evalúa."
+   }
+  ]
+ }
+}

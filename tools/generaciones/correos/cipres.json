@@ -1,0 +1,33 @@
+{
+ "page": "colegios-cipres",
+ "ficha": "ficha-cipres-bbfb4289",
+ "score": 32,
+ "name": {
+  "label": "Colegio Ciprés",
+  "en": "el Colegio Ciprés",
+  "sentence": "el Colegio Ciprés",
+  "con": "con el Colegio Ciprés",
+  "a": "al Colegio Ciprés"
+ },
+ "observations": [
+  "Su sección de historia cuenta que nació en 2013.",
+  "Su sitio conserva testimonios en inglés de una plantilla y una página de ejemplo; son lo primero que podría ver una familia que busca opiniones.",
+  "No enlaza redes sociales; no encontramos jornada de admisión ni recorrido virtual."
+ ],
+ "offer": {
+  "h2": "Jornada de admisión<br>y recorrido virtual",
+  "intro": "Hoy cada familia conoce el colegio en una visita. Proponemos dos piezas para que más familias vean lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "01",
+    "title": "Diseño de jornada",
+    "text": "La jornada de admisión como experiencia completa, de la invitación al seguimiento, con microclases impartidas por sus maestros. wmn/nd diseña la experiencia; la pedagogía es del colegio."
+   },
+   {
+    "n": "03",
+    "title": "Recorrido virtual",
+    "text": "El plantel en línea, con el mismo guion de la jornada y conectado al registro. Lo ve la familia que no puede ir, antes de pedir su visita."
+   }
+  ]
+ }
+}
