@@ -345,3 +345,26 @@ function enviar_(pagina, para, asunto) {
   });
   Logger.log('Enviado a ' + para + ' · ' + url);
 }
+
+// ── Estándar · correo ligero (sin ficha publicada; la ficha se pide por respuesta) ──
+function asuntoEstandar_(colegio) {
+  return 'Generaciones 2026 · Por dónde empezaríamos — ' + colegio;
+}
+
+const ESTANDAR_1 = [
+  ['colegios-cipreses', 'cesar.hernandez@colegiocipreses.com, colegiocipreses@colegiocipreses.edu.mx, marisol.pacheco@colegiocipreses.com', 'Colegio Cipreses'],
+  ['colegios-florencia-nightingale', 'msanchez@cfn.edu.mx', 'Colegios Florencia Nightingale'],
+  ['colegios-lakeside', 'contacto@colegiolakeside.edu.mx', 'Colegio Lakeside'],
+  ['colegios-romera', 'admision@romera.edu.mx', 'Colegio Romera'],
+  ['colegios-yaocalli', 'comunicacion@yaocalli.edu.mx', 'Colegio Yaocalli']
+];
+
+// Test send: the 5 emails to Juan Luis only, with the real subject
+function probarEstandar1() {
+  const yo = 'juanluis.contreras@gmail.com';
+  ESTANDAR_1.forEach(function (c) { enviarColegio_(c[0], yo, asuntoEstandar_(c[2])); });
+}
+
+function enviarEstandar1() {
+  ESTANDAR_1.forEach(function (c) { enviarColegio_(c[0], c[1], asuntoEstandar_(c[2])); });
+}

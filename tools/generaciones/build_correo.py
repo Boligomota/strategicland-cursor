@@ -4,7 +4,7 @@ Usage: python3 build_correo.py correos/KEY.json [...]
 Every school-specific string comes from the JSON; the rest is the approved copy.
 Observations must come from verified quotes in the school's evidence register.
 """
-import json, re, sys, pathlib
+import json, re, sys, pathlib, urllib.parse
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 BASE = (ROOT / "colegios-nc-cdmx.html").read_text()
@@ -20,6 +20,19 @@ def one(s, old, new):
         raise SystemExit(f"anchor not unique ({s.count(old)}): {old[:70]}")
     return s.replace(old, new)
 
+def ligero(s, n):
+    """Light variant: no score, no published ficha; the ficha is offered on request by reply."""
+    s = one(s, "Su ficha de Generaciones 2026 está lista. Lo que vimos", "Generaciones 2026. Lo que vimos")
+    s = one(s, " Su ficha está lista y es gratis.</p>", " Si quiere su ficha, se la preparamos sin costo.</p>")
+    s = re.sub(r'(>)Su ficha(</h2>)\s*<p class="f-display"[^>]*>55<span[^>]*>&nbsp;/ 100</span></p>', r'\1Su ficha, si la pide\2', s, count=1)
+    if "Su ficha, si la pide" not in s:
+        raise SystemExit("ligero: score block not found")
+    s = one(s, "Cada calificación trae su evidencia y su fuente.</p>", "Cada calificación trae su evidencia y su fuente. Respóndanos y se la preparamos.</p>")
+    subj = urllib.parse.quote(f"Quiero mi ficha · {n['label']}")
+    s = one(s, 'href="https://wemakenoisenotdigital.com/g/ficha-nc-cdmx-67f3dac1.html"', f'href="mailto:pulse@wemakenoisenotdigital.com?subject={subj}"')
+    s = one(s, "Ver su ficha gratis &rarr;", "Pedir mi ficha &rarr;")
+    return s
+
 def build(d):
     s = BASE
     n = d["name"]
@@ -32,7 +45,9 @@ def build(d):
     o = d["observations"]
     p_mid = '<p class="f-body" style="margin:0 0 16px; font-size:17px; line-height:1.62; color:#bebbb6;">{}</p>'
     p_last = '<p class="f-body" style="margin:0; font-size:17px; line-height:1.62; color:#bebbb6;">{}</p>'
-    obs_new = "\n                  ".join([p_mid.format(o[0]), p_mid.format(o[1]), p_last.format(o[2])])
+    if not 1 <= len(o) <= 3:
+        raise SystemExit(f"{d['page']}: 1 to 3 observations")
+    obs_new = "\n                  ".join([p_mid.format(x) for x in o[:-1]] + [p_last.format(o[-1])])
     s = s[:obs_old.start(2)] + obs_new + s[obs_old.end(2):]
     of = d["offer"]
     s = one(s, "Museografía permanente<br>y laboratorio en su jornada</h2>", of["h2"] + "</h2>")
@@ -41,8 +56,11 @@ def build(d):
     b = s.index('</td>', s.index('el colegio observa y evalúa.</p>')) + 5
     r1, r2 = of["rows"]
     s = s[:a] + ROW.format(**r1) + "\n                </tr>\n                <tr>\n                  " + ROW.format(**r2) + s[b:]
-    s = one(s, 'color:#bebbb6;">55<span', f'color:#bebbb6;">{d["score"]}<span')
-    s = one(s, "g/ficha-nc-cdmx-67f3dac1.html", f"g/{d['ficha']}.html")
+    if d.get("ligero"):
+        s = ligero(s, n)
+    else:
+        s = one(s, 'color:#bebbb6;">55<span', f'color:#bebbb6;">{d["score"]}<span')
+        s = one(s, "g/ficha-nc-cdmx-67f3dac1.html", f"g/{d['ficha']}.html")
     s = one(s, "lo que hace único a NC School CDMX:", f"lo que hace único {n['a']}:")
     s = one(s, "wemakenoisenotdigital.com/colegios-nc-cdmx.html", f"wemakenoisenotdigital.com/{d['page']}.html")
     rest = s  # strip this school's own strings, then look for leftovers from the NC CDMX base

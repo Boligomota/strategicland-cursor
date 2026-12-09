@@ -1,0 +1,31 @@
+{
+ "page": "colegios-yaocalli",
+ "ligero": true,
+ "name": {
+  "label": "Colegio Yaocalli",
+  "en": "el Colegio Yaocalli",
+  "sentence": "el Colegio Yaocalli",
+  "con": "con el Colegio Yaocalli",
+  "a": "al Colegio Yaocalli"
+ },
+ "observations": [
+  "Su sitio cita a la revista Chilango, que lo reconoce como la 2.ª mejor primaria de la Ciudad de México, y tiene una página para su comunidad de exalumnas.",
+  "Su proceso de admisión incluye una sesión informativa. No encontramos en su sitio el año de fundación ni la historia del colegio."
+ ],
+ "offer": {
+  "h2": "Museografía permanente<br>y laboratorio en su jornada",
+  "intro": "Su sesión informativa ya existe. Proponemos dos piezas para que cuente lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "05",
+    "title": "Museografía permanente",
+    "text": "Una sala en el plantel con el trabajo real de sus alumnas, su historia y la voz de sus exalumnas, convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su sesión informativa."
+   },
+   {
+    "n": "02",
+    "title": "Laboratorio dentro de su jornada",
+    "text": "Un reto de 90 a 120 minutos que madres, padres e hijas resuelven en equipo dentro de su sesión informativa. wmn/nd diseña y facilita la dinámica; el colegio observa y evalúa."
+   }
+  ]
+ }
+}

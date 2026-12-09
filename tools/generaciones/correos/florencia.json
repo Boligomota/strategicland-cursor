@@ -1,0 +1,31 @@
+{
+ "page": "colegios-florencia-nightingale",
+ "ligero": true,
+ "name": {
+  "label": "Colegios Florencia Nightingale",
+  "en": "los Colegios Florencia Nightingale",
+  "sentence": "los Colegios Florencia Nightingale",
+  "con": "con los Colegios Florencia Nightingale",
+  "a": "a los Colegios Florencia Nightingale"
+ },
+ "observations": [
+  "Tiene página de historia: los colegios nacieron hace más de 50 años, fundados por John David Myers, de Boston, y María del Refugio Myers, de Zumpango.",
+  "Tiene recorrido virtual del plantel. No encontramos en su sitio, Instagram ni Facebook una jornada de admisión con fecha: la familia llena un formulario y espera el contacto."
+ ],
+ "offer": {
+  "h2": "Jornada de admisión<br>y museografía permanente",
+  "intro": "Hoy cada familia llena un formulario y espera la llamada. Proponemos dos piezas para que más familias vean lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "01",
+    "title": "Diseño de jornada",
+    "text": "La jornada de admisión como experiencia completa, de la invitación al seguimiento, con microclases impartidas por sus maestros. wmn/nd diseña la experiencia; la pedagogía es del colegio."
+   },
+   {
+    "n": "05",
+    "title": "Museografía permanente",
+    "text": "Una sala en el plantel con el trabajo real de sus alumnos y sus más de 50 años de historia, convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su jornada."
+   }
+  ]
+ }
+}

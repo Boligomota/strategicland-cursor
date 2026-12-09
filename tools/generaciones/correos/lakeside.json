@@ -1,0 +1,31 @@
+{
+ "page": "colegios-lakeside",
+ "ligero": true,
+ "name": {
+  "label": "Colegio Lakeside",
+  "en": "el Colegio Lakeside",
+  "sentence": "el Colegio Lakeside",
+  "con": "con el Colegio Lakeside",
+  "a": "al Colegio Lakeside"
+ },
+ "observations": [
+  "Su sitio cuenta que cada año sus alumnos viajan al Kennedy Space Center de la NASA y que han sido reconocidos varios años seguidos en concursos de robótica.",
+  "Ya ofrece pláticas informativas en fechas establecidas. No encontramos en su sitio la historia del colegio."
+ ],
+ "offer": {
+  "h2": "Museografía permanente<br>y laboratorio en su jornada",
+  "intro": "Sus pláticas informativas ya existen. Proponemos dos piezas para que cuenten lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "05",
+    "title": "Museografía permanente",
+    "text": "Una sala en el plantel con el trabajo real de sus alumnos, sus proyectos de robótica incluidos, y la historia del colegio convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su plática informativa."
+   },
+   {
+    "n": "02",
+    "title": "Laboratorio dentro de su jornada",
+    "text": "Un reto de 90 a 120 minutos que padres e hijos resuelven en equipo dentro de su plática informativa. wmn/nd diseña y facilita la dinámica; el colegio observa y evalúa."
+   }
+  ]
+ }
+}
