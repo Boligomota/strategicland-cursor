@@ -15,6 +15,8 @@ CSV columns (UTF-8, header required):
     para         recipients, separated by ';'
     asunto       subject line (manifest only)
     observacion  plain text; blank line = new paragraph. HTML is escaped.
+    oferta       optional: extra offer block after the SEO strategy (redesign / online store).
+                 First line = h2; following paragraphs = body. Empty = block omitted.
 
 Output:
     <out>/<lote>/<slug>.html   one file per row, ready for the Gmail plugin
@@ -96,6 +98,35 @@ def render_observation(text: str) -> str:
     return "\n".join(out)
 
 
+EXTRA_EYEBROW = "Además de la auditoría"
+
+
+def render_extra(text: str) -> str:
+    """Extra offer section (a full table row) or '' when the CSV cell is empty."""
+    text = (text or "").strip()
+    if not text:
+        return ""
+    title, _, body = text.partition("\n")
+    paragraphs = [p.strip() for p in re.split(r"\n\s*\n", body.strip()) if p.strip()]
+    ps = []
+    for i, p in enumerate(paragraphs):
+        margin = "0" if i == len(paragraphs) - 1 else "0 0 16px"
+        ps.append(f'      <p class="f-body" style="margin:{margin}; font-size:17px; line-height:1.62; '
+                  f'color:#938f8a;">{inline(p)}</p>')
+    return "\n".join([
+        "<tr>",
+        '  <td class="px" style="padding:0 40px 44px;">',
+        '    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-top:1px solid #393632;">',
+        '      <tr><td style="padding-top:36px;">',
+        f'      <p class="f-mono" style="margin:0 0 14px; font-size:10px; color:#ff5e00; text-transform:uppercase; letter-spacing:2px;">{EXTRA_EYEBROW}</p>',
+        f'      <h2 class="f-display h2" style="margin:0 0 20px; font-size:26px; line-height:1.12; font-weight:700; color:#bebbb6; text-transform:uppercase;">{html.escape(title.strip(), quote=False)}</h2>',
+        *ps,
+        "      </td></tr>",
+        "    </table>",
+        "  </td>",
+        "</tr>"])
+
+
 def build(base: str, observation_html: str) -> str:
     if base.count(START) != 1 or base.count(END) != 1:
         raise ValueError("base HTML must contain exactly one OBS:START and one OBS:END")
@@ -146,6 +177,8 @@ def main() -> int:
             for block, content in segments[seg_key].items():
                 page = replace_block(page, block, content)
             page = build(page, render_observation(row["observacion"]))
+            if "<!-- EXTRA:START -->" in page:
+                page = replace_block(page, "EXTRA", render_extra(row.get("oferta", "")))
         except ValueError as e:
             errors.append(f"line {n} ({slug}): {e}")
             continue

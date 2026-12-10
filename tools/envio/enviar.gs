@@ -446,3 +446,48 @@ function enviarEstandar45() {
   });
   Logger.log('Listo: ' + todos.length + ' correos enviados.');
 }
+
+// ── Industria · Lote 5 (10-dic-2026) ── first address in To, the rest in CC
+function enviarIndustria_(pagina, para, asunto) {
+  const url = 'https://wemakenoisenotdigital.com/' + pagina + '.html';
+  const res = UrlFetchApp.fetch(url + '?v=' + Date.now(), { muteHttpExceptions: true });
+  if (res.getResponseCode() !== 200) {
+    throw new Error('No se pudo leer ' + url + ' (código ' + res.getResponseCode() + ')');
+  }
+  const lista = para.split(',').map(function (s) { return s.trim(); }).filter(String);
+  const opciones = { htmlBody: res.getContentText('UTF-8'), name: COLEGIOS_NAME, replyTo: COLEGIOS_REPLY };
+  if (lista.length > 1) opciones.cc = lista.slice(1).join(', ');
+  const cuenta = Session.getActiveUser().getEmail().toLowerCase();
+  if (cuenta !== COLEGIOS_FROM) {
+    const alias = GmailApp.getAliases().map(function (a) { return a.toLowerCase(); });
+    if (alias.indexOf(COLEGIOS_FROM) === -1) {
+      throw new Error('No se envió nada: el script corre en ' + cuenta + ' y ' + COLEGIOS_FROM + ' no está en su "Enviar como".');
+    }
+    opciones.from = COLEGIOS_FROM;
+  }
+  GmailApp.sendEmail(lista[0], asunto, 'wmn/nd. Ver en navegador: ' + url, opciones);
+  Logger.log('Enviado a ' + lista[0] + (opciones.cc ? ' (CC ' + opciones.cc + ')' : '') + ' · ' + url);
+}
+
+const INDUSTRIA_5 = [
+  ['industria-humbrall', 'marketing@humbrall.com, asistentedg@humbrall.com', 'ChatGPT recomienda a Humbrall; Gemini no la nombra'],
+  ['industria-fariel', 'contacto@fariel.com.mx, diana.rus@fariel.com.mx', 'ChatGPT pone a Fariel primero, con un teléfono equivocado'],
+  ['industria-la-hacienda', 'gerencia.general@clubdegolflahacienda.com, gabriela.avila@hacienda.club', 'ChatGPT y Gemini recomiendan La Hacienda; su sitio no dice cómo ser socio'],
+  ['industria-vallescondido', 'cguerrero@clubvallescondido.com, amunoz@clubvallescondido.com', 'Vallescondido aparece en ChatGPT y Gemini, pero su sitio sigue en construcción'],
+  ['industria-zentrix', 'jurodriguez@assatex.com', 'La versión en español de Zentrix está en inglés'],
+  ['industria-piessa', 'contacto@piessa.com, info@piessa.com', 'Grupo Piessa ya tiene tienda en su sitio, pero no vende']
+];
+
+// Test send: the 6 emails to Juan Luis only, with the real subject
+function probarIndustria5() {
+  INDUSTRIA_5.forEach(function (c) { enviarIndustria_(c[0], 'juanluis.contreras@gmail.com', c[2]); });
+}
+
+// One run: the 6 emails, 2 s apart
+function enviarIndustria5() {
+  INDUSTRIA_5.forEach(function (c, i) {
+    enviarIndustria_(c[0], c[1], c[2]);
+    if (i < INDUSTRIA_5.length - 1) Utilities.sleep(2000);
+  });
+  Logger.log('Listo: ' + INDUSTRIA_5.length + ' correos enviados.');
+}
