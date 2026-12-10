@@ -1,0 +1,31 @@
+{
+ "page": "colegios-motolinia-cedee",
+ "ligero": true,
+ "name": {
+  "label": "Centro Escolar Dolores Echeverría",
+  "en": "el Centro Escolar Dolores Echeverría",
+  "sentence": "el Centro Escolar Dolores Echeverría",
+  "con": "con el Centro Escolar Dolores Echeverría",
+  "a": "al Centro Escolar Dolores Echeverría"
+ },
+ "observations": [
+  "Forma parte de la familia Motolinía, con más de cien años en la educación, y en Instagram recuerda la vida de la Madre Lolita, fundadora de los Colegios Motolinía.",
+  "Tiene recorrido virtual en su sitio. No encontramos en su sitio, Instagram ni Facebook una jornada de admisión con fecha: la familia pide informes por WhatsApp, correo o teléfono."
+ ],
+ "offer": {
+  "h2": "Jornada de admisión<br>y museografía permanente",
+  "intro": "Hoy cada familia pide informes por WhatsApp, correo o teléfono. Proponemos dos piezas para que más familias vean lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "01",
+    "title": "Diseño de jornada",
+    "text": "La jornada de admisión como experiencia completa, de la invitación al seguimiento, con microclases impartidas por sus maestros. wmn/nd diseña la experiencia; la pedagogía es del colegio."
+   },
+   {
+    "n": "05",
+    "title": "Museografía permanente",
+    "text": "Una sala en el plantel con el trabajo real de sus alumnos y más de cien años de la familia Motolinía, convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su jornada."
+   }
+  ]
+ }
+}

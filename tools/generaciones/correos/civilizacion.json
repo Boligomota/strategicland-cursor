@@ -1,0 +1,31 @@
+{
+ "page": "colegios-civilizacion",
+ "ligero": true,
+ "name": {
+  "label": "Colegio Salesiano Civilización y Cultura",
+  "en": "el Colegio Salesiano Civilización y Cultura",
+  "sentence": "el Colegio Salesiano Civilización y Cultura",
+  "con": "con el Colegio Salesiano Civilización y Cultura",
+  "a": "al Colegio Salesiano Civilización y Cultura"
+ },
+ "observations": [
+  "En Instagram convocó a su reunión de exalumnos con la frase «Una sola familia, muchas generaciones y el mismo corazón».",
+  "No encontramos un sitio web del colegio ni, en Instagram, una jornada de admisión con fecha o un recorrido virtual."
+ ],
+ "offer": {
+  "h2": "Jornada de admisión<br>y recorrido virtual",
+  "intro": "Hoy una familia conoce el colegio por sus redes. Proponemos dos piezas para que más familias vean lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "01",
+    "title": "Diseño de jornada",
+    "text": "La jornada de admisión como experiencia completa, de la invitación al seguimiento, con microclases impartidas por sus maestros. wmn/nd diseña la experiencia; la pedagogía es del colegio."
+   },
+   {
+    "n": "03",
+    "title": "Recorrido virtual",
+    "text": "El plantel en línea, con el mismo guion de la jornada y conectado al registro. Lo ve la familia que no puede ir, antes de pedir su visita."
+   }
+  ]
+ }
+}

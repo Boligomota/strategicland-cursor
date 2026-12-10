@@ -414,3 +414,35 @@ function enviarEstandar123() {
   });
   Logger.log('Listo: ' + todos.length + ' correos enviados.');
 }
+
+const ESTANDAR_4 = [
+  ['colegios-mimos', 'administracion@mimos.org.mx, info@mimos.edu.mx', 'Mimos Mi Primer Cole'],
+  ['colegios-motolinia-cedee', 'info@cedee.mx', 'Centro Escolar Dolores Echeverría'],
+  ['colegios-ofarrill', 'contacto@colegiofarrill.edu.mx, informes@colegiofarrill.edu.mx, ofarrill.admisiones@gmail.com, admisiones.ofarrill@gmail.com', 'Colegio O’Farrill'],
+  ['colegios-oliverio-tlalpan', 'coord.admisiones.t@oliverio.edu.mx, contacto@oliverio.edu.mx', 'Colegio Oliverio Cromwell Tlalpan'],
+  ['colegios-oliverio-xochimilco', 'admin.x@oliverio.edu.mx', 'Colegio Oliverio Cromwell Xochimilco']
+];
+
+const ESTANDAR_5 = [
+  ['colegios-domingo-savio', 'admision@institutodomingosavio.edu.mx', 'Instituto Salesiano Domingo Savio'],
+  ['colegios-santa-julia', 'admisiones@colegiosalesiano.com.mx, contacto@colegiosalesiano.mx', 'Colegio Salesiano Santa Julia'],
+  ['colegios-civilizacion', 'colegiosalesianocivilizacion@gmail.com', 'Colegio Salesiano Civilización y Cultura'],
+  ['colegios-cio', 'ciocontabilidad@gmail.com', 'Colegio CIO de México'],
+  ['colegios-escuela-del-sur', 'institutoescuelaa@gmail.com', 'Instituto Escuela del Sur']
+];
+
+// Test send: the 10 emails (E4 + E5) to Juan Luis only, with the real subject
+function probarEstandar45() {
+  const yo = 'juanluis.contreras@gmail.com';
+  ESTANDAR_4.concat(ESTANDAR_5).forEach(function (c) { enviarColegio_(c[0], yo, asuntoEstandar_(c[2])); });
+}
+
+// One run: the 10 emails (E4 + E5), with a 2 s pause between sends
+function enviarEstandar45() {
+  const todos = ESTANDAR_4.concat(ESTANDAR_5);
+  todos.forEach(function (c, i) {
+    enviarColegio_(c[0], c[1], asuntoEstandar_(c[2]));
+    if (i < todos.length - 1) Utilities.sleep(2000);
+  });
+  Logger.log('Listo: ' + todos.length + ' correos enviados.');
+}
