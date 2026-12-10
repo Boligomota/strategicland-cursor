@@ -1,0 +1,31 @@
+{
+ "page": "colegios-mexico-bachillerato",
+ "ligero": true,
+ "name": {
+  "label": "Colegio México Bachillerato",
+  "en": "el Colegio México Bachillerato",
+  "sentence": "el Colegio México Bachillerato",
+  "con": "con el Colegio México Bachillerato",
+  "a": "al Colegio México Bachillerato"
+ },
+ "observations": [
+  "Su sitio cuenta su historia: empezó en los años 40 en la calle de Mérida, en la Roma, llegó a Acoxpa en 1975 y abrió el bachillerato en 1991. En Instagram tiene una sección dedicada a sus exalumnos.",
+  "Ya abrió su admisión 2027-2028; la familia agenda una visita, presencial o virtual. No encontramos una jornada de admisión con fecha ni un recorrido virtual."
+ ],
+ "offer": {
+  "h2": "Jornada de admisión<br>y recorrido virtual",
+  "intro": "Hoy cada familia conoce el colegio en una visita con cita. Proponemos dos piezas para que más familias vean lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "01",
+    "title": "Diseño de jornada",
+    "text": "La jornada de admisión como experiencia completa, de la invitación al seguimiento, con microclases impartidas por sus maestros. wmn/nd diseña la experiencia; la pedagogía es del colegio."
+   },
+   {
+    "n": "03",
+    "title": "Recorrido virtual",
+    "text": "El plantel en línea, con el mismo guion de la jornada y conectado al registro. Lo ve la familia que no puede ir, antes de pedir su visita."
+   }
+  ]
+ }
+}
