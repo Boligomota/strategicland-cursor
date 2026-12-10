@@ -404,3 +404,13 @@ function probarEstandar3() {
 function enviarEstandar3() {
   ESTANDAR_3.forEach(function (c) { enviarColegio_(c[0], c[1], asuntoEstandar_(c[2])); });
 }
+
+// One run: the 15 Estándar emails (E1 + E2 + E3), in order, with a 2 s pause between sends
+function enviarEstandar123() {
+  const todos = ESTANDAR_1.concat(ESTANDAR_2, ESTANDAR_3);
+  todos.forEach(function (c, i) {
+    enviarColegio_(c[0], c[1], asuntoEstandar_(c[2]));
+    if (i < todos.length - 1) Utilities.sleep(2000);
+  });
+  Logger.log('Listo: ' + todos.length + ' correos enviados.');
+}
