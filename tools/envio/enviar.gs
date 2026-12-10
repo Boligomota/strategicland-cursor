@@ -386,3 +386,21 @@ function probarEstandar2() {
 function enviarEstandar2() {
   ESTANDAR_2.forEach(function (c) { enviarColegio_(c[0], c[1], asuntoEstandar_(c[2])); });
 }
+
+const ESTANDAR_3 = [
+  ['colegios-ingles-mexicano', 'admisiones@iim.edu.mx', 'Instituto Inglés Mexicano'],
+  ['colegios-regina', 'admisiones@imr.edu.mx', 'Instituto Mexicano Regina'],
+  ['colegios-nursia', 'comunicacion@institutonursia.edu.mx', 'Instituto Nursia'],
+  ['colegios-olimpia', 'atencionapadres@olimpia.edu.mx', 'Instituto Olimpia'],
+  ['colegios-mexico-bachillerato', 'admisiones@cmb.edu.mx', 'Colegio México Bachillerato']
+];
+
+// Test send: the 5 emails to Juan Luis only, with the real subject
+function probarEstandar3() {
+  const yo = 'juanluis.contreras@gmail.com';
+  ESTANDAR_3.forEach(function (c) { enviarColegio_(c[0], yo, asuntoEstandar_(c[2])); });
+}
+
+function enviarEstandar3() {
+  ESTANDAR_3.forEach(function (c) { enviarColegio_(c[0], c[1], asuntoEstandar_(c[2])); });
+}
