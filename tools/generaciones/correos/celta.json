@@ -1,0 +1,32 @@
+{
+ "page": "colegios-celta",
+ "name": {
+  "label": "Colegio Celta Internacional",
+  "en": "el Colegio Celta Internacional",
+  "sentence": "el Colegio Celta Internacional",
+  "con": "con el Colegio Celta Internacional",
+  "a": "al Colegio Celta Internacional"
+ },
+ "observations": [
+  "Su sitio presenta su programa del Bachillerato Internacional y el uso de realidad virtual en el aula.",
+  "El botón «Agenda un Tour» abre un correo a tres direcciones, y la opción «Video Tour» del menú no lleva a ninguna página. No encontramos en su sitio ni en Facebook una jornada de admisión con fecha."
+ ],
+ "offer": {
+  "h2": "Jornada de admisión<br>y recorrido virtual",
+  "intro": "Hoy una familia pide informes por correo. Proponemos dos piezas para que más familias vean lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "01",
+    "title": "Diseño de jornada",
+    "text": "La jornada de admisión como experiencia completa, de la invitación al seguimiento, con microclases impartidas por sus maestros. wmn/nd diseña la experiencia; la pedagogía es del colegio."
+   },
+   {
+    "n": "03",
+    "title": "Recorrido virtual",
+    "text": "El plantel en línea, con el mismo guion de la jornada y conectado al registro. Lo ve la familia que no puede ir, antes de pedir su visita."
+   }
+  ]
+ },
+ "score": 30,
+ "ficha": "ficha-celta-365e3603"
+}

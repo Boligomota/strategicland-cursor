@@ -1,0 +1,32 @@
+{
+ "page": "colegios-liceo-rosemont",
+ "name": {
+  "label": "Liceo de Monterrey Rosemont",
+  "en": "el Liceo de Monterrey Rosemont",
+  "sentence": "el Liceo de Monterrey Rosemont",
+  "con": "con el Liceo de Monterrey Rosemont",
+  "a": "al Liceo de Monterrey Rosemont"
+ },
+ "observations": [
+  "Su sitio presenta un programa para niñas de tercero de preescolar a noveno grado, con el Programa de los Años Intermedios del Bachillerato Internacional y tres idiomas.",
+  "Ya ofrece recorridos con día y hora fijos: miércoles a las 10:00 y 11:00, jueves a las 8:30 y 9:30."
+ ],
+ "offer": {
+  "h2": "Museografía permanente<br>y laboratorio en su visita",
+  "intro": "Sus recorridos ya tienen fecha. Proponemos dos piezas para que cuenten lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "05",
+    "title": "Museografía permanente",
+    "text": "Una sala en el plantel con el trabajo real de sus alumnas y la historia del colegio, convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su visita."
+   },
+   {
+    "n": "02",
+    "title": "Laboratorio dentro de su visita",
+    "text": "Un reto de 90 a 120 minutos que madres, padres e hijas resuelven en equipo durante su visita. wmn/nd diseña y facilita la dinámica; el colegio observa y evalúa."
+   }
+  ]
+ },
+ "score": 30,
+ "ficha": "ficha-liceo-rosemont-6a6c936a"
+}

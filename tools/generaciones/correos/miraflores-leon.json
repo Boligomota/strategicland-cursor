@@ -1,0 +1,32 @@
+{
+ "page": "colegios-miraflores-leon",
+ "name": {
+  "label": "Colegio Miraflores León",
+  "en": "el Colegio Miraflores León",
+  "sentence": "el Colegio Miraflores León",
+  "con": "con el Colegio Miraflores León",
+  "a": "al Colegio Miraflores León"
+ },
+ "observations": [
+  "En Instagram cerraron el centenario de su congregación, fundada en 1925, y su sitio recuerda que llegaron a León en 1958.",
+  "Su proceso empieza con un formulario: datos, visita, evaluación y entrevista. No encontramos en su sitio ni en Instagram una jornada de admisión con fecha ni un recorrido virtual."
+ ],
+ "offer": {
+  "h2": "Jornada de admisión<br>y recorrido virtual",
+  "intro": "Hoy cada familia llena un formulario y espera la llamada. Proponemos dos piezas para que más familias vean lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "01",
+    "title": "Diseño de jornada",
+    "text": "La jornada de admisión como experiencia completa, de la invitación al seguimiento, con microclases impartidas por sus maestros. wmn/nd diseña la experiencia; la pedagogía es del colegio."
+   },
+   {
+    "n": "03",
+    "title": "Recorrido virtual",
+    "text": "El plantel en línea, con el mismo guion de la jornada y conectado al registro. Lo ve la familia que no puede ir, antes de pedir su visita."
+   }
+  ]
+ },
+ "score": 28,
+ "ficha": "ficha-miraflores-leon-20b022b7"
+}

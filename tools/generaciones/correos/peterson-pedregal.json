@@ -1,0 +1,32 @@
+{
+ "page": "colegios-peterson-pedregal",
+ "name": {
+  "label": "Peterson School — Pedregal",
+  "en": "Peterson School — Pedregal",
+  "sentence": "Peterson School — Pedregal",
+  "con": "con Peterson School — Pedregal",
+  "a": "a Peterson School — Pedregal"
+ },
+ "observations": [
+  "Sus dos planteles de Pedregal, preescolar y primaria, tienen cada uno su visita virtual y publican las colegiaturas 2026-2027.",
+  "Para conocerlos, la familia agenda un recorrido privado. No encontramos una jornada de admisión con fecha en su sitio ni en redes."
+ ],
+ "offer": {
+  "h2": "Jornada de admisión<br>y museografía permanente",
+  "intro": "Hoy cada familia conoce el colegio en una visita con cita. Proponemos dos piezas para que más familias vean lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "01",
+    "title": "Diseño de jornada",
+    "text": "La jornada de admisión como experiencia completa, de la invitación al seguimiento, con microclases impartidas por sus maestros. wmn/nd diseña la experiencia; la pedagogía es del colegio."
+   },
+   {
+    "n": "05",
+    "title": "Museografía permanente",
+    "text": "Una sala en el plantel con el trabajo real de sus alumnos y la historia del colegio, convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su jornada."
+   }
+  ]
+ },
+ "score": 43,
+ "ficha": "ficha-peterson-pedregal-ed649f80"
+}

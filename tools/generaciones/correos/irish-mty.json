@@ -1,0 +1,32 @@
+{
+ "page": "colegios-irish-mty",
+ "name": {
+  "label": "Irish Monterrey",
+  "en": "Irish Monterrey",
+  "sentence": "Irish Monterrey",
+  "con": "con Irish Monterrey",
+  "a": "a Irish Monterrey"
+ },
+ "observations": [
+  "Publica en su sitio proyectos de alumnos como «Project 2040», una investigación sobre la biodiversidad del campus. Su sección de eventos aparece sin próximos eventos.",
+  "Su página de admisiones es un PDF para descargar. No encontramos en su sitio ni en Instagram una jornada de admisión con fecha ni un recorrido virtual."
+ ],
+ "offer": {
+  "h2": "Jornada de admisión<br>y recorrido virtual",
+  "intro": "Hoy una familia pide informes por teléfono o WhatsApp. Proponemos dos piezas para que más familias vean lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "01",
+    "title": "Diseño de jornada",
+    "text": "La jornada de admisión como experiencia completa, de la invitación al seguimiento, con microclases impartidas por sus maestros. wmn/nd diseña la experiencia; la pedagogía es del colegio."
+   },
+   {
+    "n": "03",
+    "title": "Recorrido virtual",
+    "text": "El plantel en línea, con el mismo guion de la jornada y conectado al registro. Lo ve la familia que no puede ir, antes de pedir su visita."
+   }
+  ]
+ },
+ "score": 33,
+ "ficha": "ficha-irish-mty-ea32cd7b"
+}

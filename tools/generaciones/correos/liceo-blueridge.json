@@ -1,0 +1,32 @@
+{
+ "page": "colegios-liceo-blueridge",
+ "name": {
+  "label": "Liceo de Monterrey Blueridge",
+  "en": "el Liceo de Monterrey Blueridge",
+  "sentence": "el Liceo de Monterrey Blueridge",
+  "con": "con el Liceo de Monterrey Blueridge",
+  "a": "al Liceo de Monterrey Blueridge"
+ },
+ "observations": [
+  "Su Instagram muestra las visitas de escuelas de Irlanda y Estados Unidos con las que el colegio mantiene alianzas.",
+  "Ya ofrece recorridos con día y hora fijos: miércoles y jueves, a las 8:00 y a las 9:00."
+ ],
+ "offer": {
+  "h2": "Museografía permanente<br>y laboratorio en su visita",
+  "intro": "Sus recorridos ya tienen fecha. Proponemos dos piezas para que cuenten lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "05",
+    "title": "Museografía permanente",
+    "text": "Una sala en el plantel con el trabajo real de sus alumnos y la historia del colegio, convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su visita."
+   },
+   {
+    "n": "02",
+    "title": "Laboratorio dentro de su visita",
+    "text": "Un reto de 90 a 120 minutos que padres e hijos resuelven en equipo durante su visita. wmn/nd diseña y facilita la dinámica; el colegio observa y evalúa."
+   }
+  ]
+ },
+ "score": 38,
+ "ficha": "ficha-liceo-blueridge-38c5000d"
+}

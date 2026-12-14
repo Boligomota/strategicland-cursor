@@ -1,0 +1,31 @@
+{
+ "page": "colegios-patria-ags",
+ "ligero": true,
+ "name": {
+  "label": "Colegio Patria Aguascalientes",
+  "en": "Colegio Patria Aguascalientes",
+  "sentence": "Colegio Patria Aguascalientes",
+  "con": "con Colegio Patria Aguascalientes",
+  "a": "a Colegio Patria Aguascalientes"
+ },
+ "observations": [
+  "Su página de Facebook ofrece maternal, preescolar, primaria y secundaria; su publicación más reciente anuncia inscripciones abiertas el 14 de julio de 2025.",
+  "No encontramos sitio web. Los informes llegan por WhatsApp, Messenger o correo."
+ ],
+ "offer": {
+  "h2": "Sitio nuevo<br>y jornada de admisión",
+  "intro": "Hoy su sitio es la primera visita de una familia. Proponemos dos piezas para que vea lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "06",
+    "title": "Sitio del colegio",
+    "text": "Un sitio nuevo, rápido y legible en el celular, con admisiones, costos y fechas a un clic, escrito para que Google y los asistentes de IA lo encuentren y lo citen. wmn/nd lo diseña y lo construye; el colegio lo actualiza."
+   },
+   {
+    "n": "01",
+    "title": "Diseño de jornada",
+    "text": "La jornada de admisión como experiencia completa, de la invitación al seguimiento, con microclases impartidas por sus maestros. wmn/nd diseña la experiencia; la pedagogía es del colegio."
+   }
+  ]
+ }
+}

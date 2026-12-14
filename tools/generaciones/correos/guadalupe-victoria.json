@@ -1,0 +1,31 @@
+{
+ "page": "colegios-guadalupe-victoria",
+ "ligero": true,
+ "name": {
+  "label": "Instituto Guadalupe Victoria",
+  "en": "el Instituto Guadalupe Victoria",
+  "sentence": "el Instituto Guadalupe Victoria",
+  "con": "con el Instituto Guadalupe Victoria",
+  "a": "al Instituto Guadalupe Victoria"
+ },
+ "observations": [
+  "Para el 13 de diciembre anunciaron un videomapping por los 220 años de la llegada del instituto a Aguascalientes.",
+  "Su Facebook enlaza a guadalupevictoria.com.mx, que hoy muestra la página de espera de su proveedor de hosting. La familia pide informes por Facebook, WhatsApp o correo."
+ ],
+ "offer": {
+  "h2": "Sitio nuevo<br>y jornada de admisión",
+  "intro": "Hoy su sitio es la primera visita de una familia. Proponemos dos piezas para que vea lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "06",
+    "title": "Sitio del colegio",
+    "text": "Un sitio nuevo, rápido y legible en el celular, con admisiones, costos y fechas a un clic, escrito para que Google y los asistentes de IA lo encuentren y lo citen. wmn/nd lo diseña y lo construye; el colegio lo actualiza."
+   },
+   {
+    "n": "01",
+    "title": "Diseño de jornada",
+    "text": "La jornada de admisión como experiencia completa, de la invitación al seguimiento, con microclases impartidas por sus maestros. wmn/nd diseña la experiencia; la pedagogía es del colegio."
+   }
+  ]
+ }
+}

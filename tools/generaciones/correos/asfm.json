@@ -1,0 +1,32 @@
+{
+ "page": "colegios-asfm",
+ "name": {
+  "label": "American School Foundation of Monterrey",
+  "en": "la American School Foundation of Monterrey",
+  "sentence": "la American School Foundation of Monterrey",
+  "con": "con la American School Foundation of Monterrey",
+  "a": "a la American School Foundation of Monterrey"
+ },
+ "observations": [
+  "Su historia empieza en 1928, cuando un grupo de familias de Monterrey abrió la escuela. Su sitio la cuenta como «más de 90», «más de 95» y «más de 96» años, según la página.",
+  "Sus open house de Instagram son para las familias que ya están en el colegio. Para una familia nueva, el sitio ofrece un teléfono y un formulario para agendar visita; no encontramos una jornada de admisión con fecha ni un recorrido virtual."
+ ],
+ "offer": {
+  "h2": "Jornada de admisión<br>y recorrido virtual",
+  "intro": "Hoy cada familia conoce el colegio en una visita con cita. Proponemos dos piezas para que más familias vean lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "01",
+    "title": "Diseño de jornada",
+    "text": "La jornada de admisión como experiencia completa, de la invitación al seguimiento, con microclases impartidas por sus maestros. wmn/nd diseña la experiencia; la pedagogía es del colegio."
+   },
+   {
+    "n": "03",
+    "title": "Recorrido virtual",
+    "text": "El plantel en línea, con el mismo guion de la jornada y conectado al registro. Lo ve la familia que no puede ir, antes de pedir su visita."
+   }
+  ]
+ },
+ "score": 33,
+ "ficha": "ficha-asfm-4d684524"
+}

@@ -1,0 +1,32 @@
+{
+ "page": "colegios-peterson-lomas",
+ "name": {
+  "label": "Peterson School — Lomas",
+  "en": "Peterson School — Lomas",
+  "sentence": "Peterson School — Lomas",
+  "con": "con Peterson School — Lomas",
+  "a": "a Peterson School — Lomas"
+ },
+ "observations": [
+  "Su sitio presenta a Lomas como el campus más antiguo de Peterson, fundado en 1965, con una visita virtual y las colegiaturas 2026-2027 publicadas.",
+  "Para conocerlo, la familia agenda un recorrido privado. No encontramos una jornada de admisión con fecha en su sitio ni en redes."
+ ],
+ "offer": {
+  "h2": "Jornada de admisión<br>y museografía permanente",
+  "intro": "Hoy cada familia conoce el colegio en una visita con cita. Proponemos dos piezas para que más familias vean lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "01",
+    "title": "Diseño de jornada",
+    "text": "La jornada de admisión como experiencia completa, de la invitación al seguimiento, con microclases impartidas por sus maestros. wmn/nd diseña la experiencia; la pedagogía es del colegio."
+   },
+   {
+    "n": "05",
+    "title": "Museografía permanente",
+    "text": "Una sala en el plantel con el trabajo real de sus alumnos y la historia del campus más antiguo de Peterson, abierto en 1965, convertida en un archivo digital que crece cada ciclo. Es lo que la familia recorre durante su jornada."
+   }
+  ]
+ },
+ "score": 43,
+ "ficha": "ficha-peterson-lomas-6bf516e0"
+}

@@ -1,0 +1,32 @@
+{
+ "page": "colegios-cip",
+ "name": {
+  "label": "Colegio Inglés de Puebla",
+  "en": "el Colegio Inglés de Puebla",
+  "sentence": "el Colegio Inglés de Puebla",
+  "con": "con el Colegio Inglés de Puebla",
+  "a": "al Colegio Inglés de Puebla"
+ },
+ "observations": [
+  "La historia de su sitio termina en 2011, cuando el colegio cumplió 25 años. En Instagram ya habla de 40 años formando familias en Puebla.",
+  "El menú del sitio todavía anuncia «Reinscripciones 2023-2024». La familia agenda su visita en un formulario; no encontramos una jornada de admisión con fecha ni un recorrido virtual."
+ ],
+ "offer": {
+  "h2": "Jornada de admisión<br>y recorrido virtual",
+  "intro": "Hoy cada familia conoce el colegio en una visita con cita. Proponemos dos piezas para que más familias vean lo que el colegio produce.",
+  "rows": [
+   {
+    "n": "01",
+    "title": "Diseño de jornada",
+    "text": "La jornada de admisión como experiencia completa, de la invitación al seguimiento, con microclases impartidas por sus maestros. wmn/nd diseña la experiencia; la pedagogía es del colegio."
+   },
+   {
+    "n": "03",
+    "title": "Recorrido virtual",
+    "text": "El plantel en línea, con el mismo guion de la jornada y conectado al registro. Lo ve la familia que no puede ir, antes de pedir su visita."
+   }
+  ]
+ },
+ "score": 60,
+ "ficha": "ficha-cip-fbf029a2"
+}
