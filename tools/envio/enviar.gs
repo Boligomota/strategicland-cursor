@@ -491,3 +491,40 @@ function enviarIndustria5() {
   });
   Logger.log('Listo: ' + INDUSTRIA_5.length + ' correos enviados.');
 }
+
+// ── Generaciones 2026 · Tanda 6 (14-dic-2026): 14 Tier A con ficha + 5 ligeros ──
+const TANDA6_FICHA = [
+  ['colegios-asfm', 'contact@asfm.edu.mx', 'American School Foundation of Monterrey'],
+  ['colegios-cap', 'admisiones@cap.edu.mx', 'Colegio Americano de Puebla'],
+  ['colegios-celta', 'contacto@celta.edu.mx, luis.altamirano@celta.edu.mx, arlin.villarreal@celta.edu.mx', 'Colegio Celta Internacional'],
+  ['colegios-cip', 'info@cip.edu.mx', 'Colegio Inglés de Puebla'],
+  ['colegios-miraflores-leon', 'admisiones@mirafloresleon.edu.mx, informacion@mirafloresleon.edu.mx', 'Colegio Miraflores León'],
+  ['colegios-peterson-lomas', 'admisiones_lomas@peterson.mx', 'Peterson School — Lomas'],
+  ['colegios-peterson-pedregal', 'admisiones_pedregal@peterson.mx', 'Peterson School — Pedregal'],
+  ['colegios-jfk', 'admissions@jfk.edu.mx, gasanchez@jfk.edu.mx, ghgarcia@jfk.edu.mx', 'John F. Kennedy School'],
+  ['colegios-cingles', 'admissions@cingles.edu.mx, school.information@cingles.edu.mx', 'Colegio Inglés'],
+  ['colegios-irish-mty', 'irish@irishmonterrey.com', 'Irish Monterrey'],
+  ['colegios-liceo-blueridge', 'admisiones@liceo.edu.mx', 'Liceo de Monterrey Blueridge'],
+  ['colegios-liceo-rosemont', 'admisiones@liceodemtyrosemont.edu.mx', 'Liceo de Monterrey Rosemont'],
+  ['colegios-liceo-redwood', 'admisiones@liceodemonterrey.edu.mx', 'Liceo de Monterrey Redwood'],
+  ['colegios-mater', 'admisiones@mater.edu.mx', 'Mater International Institute']
+];
+const TANDA6_LIGERO = [
+  ['colegios-lincoln-ags', 'contacto@colegiolincoln.edu.mx', 'Colegio Lincoln'],
+  ['colegios-alamo-ags', 'direccion.academica@colegio-alamo.edu.mx', 'Colegio Nueva Era Álamo'],
+  ['colegios-guadalupe-victoria', 'informes@guadalupevictoria.com.mx', 'Instituto Guadalupe Victoria'],
+  ['colegios-patria-ags', 'patria.ags@hotmail.com', 'Colegio Patria Aguascalientes'],
+  ['colegios-patria-merida', 'info@instituto-patria.edu.mx', 'Instituto Patria']
+];
+
+// Prueba: manda una pieza con ficha y una ligera a pulse@ (no toca colegios)
+function probarTanda6() {
+  enviarColegio_(TANDA6_FICHA[0][0], COLEGIOS_FROM, '[PRUEBA] ' + asuntoColegio_(TANDA6_FICHA[0][2]));
+  enviarColegio_(TANDA6_LIGERO[4][0], COLEGIOS_FROM, '[PRUEBA] ' + asuntoEstandar_(TANDA6_LIGERO[4][2]));
+}
+
+// Envío real: 19 correos, 2 segundos entre cada uno
+function enviarTanda6() {
+  TANDA6_FICHA.forEach(function (c) { enviarColegio_(c[0], c[1], asuntoColegio_(c[2])); Utilities.sleep(2000); });
+  TANDA6_LIGERO.forEach(function (c) { enviarColegio_(c[0], c[1], asuntoEstandar_(c[2])); Utilities.sleep(2000); });
+}
