@@ -492,6 +492,33 @@ function enviarIndustria5() {
   Logger.log('Listo: ' + INDUSTRIA_5.length + ' correos enviados.');
 }
 
+const INDUSTRIA_6 = [
+  ['industria-ferroenvases', 'ventas@ferroenvases.com', 'Ferroenvases no aparece cuando buscan tambores para químicos'],
+  ['industria-peliculas-plasticas', 'contacto@peliculasplasticas.com.mx', 'Películas Plásticas no aparece cuando buscan empaque flexible en bobina'],
+  ['industria-setohe', 'contacto@setohe.com', 'Setohe no aparece cuando buscan mobiliario para punto de venta'],
+  ['industria-gti', 'fmendez@gtimex.com.mx, rsanchez@gtimex.com.mx', 'Un sitio que todavía pide Adobe Flash'],
+  ['industria-chiluca', 'asistentededireccion@chiluca.com.mx, hreveles@chiluca.com.mx', 'ChatGPT y Gemini mandan a clubchiluca.com, y dice «Under Construction»'],
+  ['industria-bellavista', 'coordinacion@cgb.mx, club@prodigy.net.mx', 'Para las marcas que activan en Bellavista'],
+  ['industria-servicios', 'ventas@acerosturia.com.mx', 'Para el equipo de Aceros Turia'],
+  ['industria-servicios', 'ventas@europlast.com.mx', 'Para el equipo de Europlast'],
+  ['industria-servicios', 'info@BriggsEquipmentMexico.com, arocha@yalemex.com.mx', 'Para el equipo de Briggs Equipment México'],
+  ['industria-vallescondido', 'ventas@clubvallescondido.com', 'Vallescondido aparece en ChatGPT y Gemini, pero su sitio sigue en construcción']
+];
+
+// Test send: the 10 emails to Juan Luis only, with the real subject
+function probarIndustria6() {
+  INDUSTRIA_6.forEach(function (c) { enviarIndustria_(c[0], 'juanluis.contreras@gmail.com', c[2]); });
+}
+
+// One run: the 10 emails, 2 s apart (lote 6 + pending Vallescondido ventas@)
+function enviarIndustria6() {
+  INDUSTRIA_6.forEach(function (c, i) {
+    enviarIndustria_(c[0], c[1], c[2]);
+    if (i < INDUSTRIA_6.length - 1) Utilities.sleep(2000);
+  });
+  Logger.log('Listo: ' + INDUSTRIA_6.length + ' correos enviados.');
+}
+
 // ── Generaciones 2026 · Tanda 6 (14-dic-2026): 14 Tier A con ficha + 5 ligeros ──
 const TANDA6_FICHA = [
   ['colegios-asfm', 'contact@asfm.edu.mx', 'American School Foundation of Monterrey'],
