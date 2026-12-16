@@ -563,3 +563,27 @@ function probarEarlyStart() {
 function enviarEarlyStart() {
   enviarColegio_('colegios-early-start', 'informacion@earlystart.com.mx', asuntoEstandar_('Early Start School'));
 }
+
+// ─── 2026-12-16 · Royal Holiday (wmn/nd, desde pulse@) ─────────────────
+const ASUNTO_RH = 'Agencia para Royal Holiday · producción, estrategia y audiovisual — wmn/nd';
+function probarRoyalHoliday() {
+  enviarIndustria_('industria-royal-holiday', 'juanluis.contreras@gmail.com', ASUNTO_RH);
+}
+function enviarRoyalHoliday() {
+  enviarIndustria_('industria-royal-holiday', 'gpina@royal-holiday.com', ASUNTO_RH);
+}
+
+// ─── 2026-12-16 · Postulaciones (desde tu Gmail personal) ──────────────
+const ASUNTO_KITCHEN = 'Postulación · Creativo Sr. — Juan Luis Contreras';
+const ASUNTO_SALOMON = 'Postulación remota · Social Media Coordinador — Juan Luis Contreras';
+function probarPostulacionesDic() {
+  const yo = 'juanluis.contreras@gmail.com';
+  enviar_('kitchenco', yo, ASUNTO_KITCHEN);
+  enviar_('salomon', yo, ASUNTO_SALOMON);
+}
+function enviarKitchen() {
+  enviar_('kitchenco', 'hola@kitchenco.mx', ASUNTO_KITCHEN);
+}
+function enviarSalomon() {
+  enviar_('salomon', 'amir.takla@salomon.com', ASUNTO_SALOMON);
+}
