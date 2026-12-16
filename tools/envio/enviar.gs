@@ -555,3 +555,11 @@ function enviarTanda6() {
   TANDA6_FICHA.forEach(function (c) { enviarColegio_(c[0], c[1], asuntoColegio_(c[2])); Utilities.sleep(2000); });
   TANDA6_LIGERO.forEach(function (c) { enviarColegio_(c[0], c[1], asuntoEstandar_(c[2])); Utilities.sleep(2000); });
 }
+
+// ── Generaciones 2026 · Early Start (contacted 13-Aug from the personal account) ──
+function probarEarlyStart() {
+  enviarColegio_('colegios-early-start', 'juanluis.contreras@gmail.com', asuntoEstandar_('Early Start School'));
+}
+function enviarEarlyStart() {
+  enviarColegio_('colegios-early-start', 'informacion@earlystart.com.mx', asuntoEstandar_('Early Start School'));
+}
