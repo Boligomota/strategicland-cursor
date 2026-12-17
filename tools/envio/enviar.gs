@@ -587,3 +587,12 @@ function enviarKitchen() {
 function enviarSalomon() {
   enviar_('salomon', 'amir.takla@salomon.com', ASUNTO_SALOMON);
 }
+
+// ─── 2026-12-17 · Capitán → Lago Baikal (wmn/nd, desde pulse@) ─────────
+const ASUNTO_CAPITAN = 'Dos salones, un solo sistema: cómo se opera un salón de eventos en 2026';
+function probarCapitanBaikal() {
+  enviarIndustria_('capitan-baikal', 'juanluis.contreras@gmail.com', ASUNTO_CAPITAN);
+}
+function enviarCapitanBaikal() {
+  enviarIndustria_('capitan-baikal', 'ventas@salonbaikal.com.mx', ASUNTO_CAPITAN);
+}

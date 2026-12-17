@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Capitán · Plataforma para salones de eventos · por wmn/nd</title>
+<meta name="description" content="Capitán: un evento completo, de la primera llamada al último invitado, en un solo lugar. Plataforma de gestión para salones de eventos, por wmn/nd.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#080807; --deep:#000; --raised:#181715; --card:#141413;
+  --fg:#bebbb6; --muted:#938f8a; --dim:#6b645c; --line:#393632; --line2:#262421;
+  --accent:#ff5e00; --ok:#7fa36b; --warn:#c9a24a;
+  --display:"Archivo",system-ui,sans-serif; --body:"Space Grotesk",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --ease:cubic-bezier(.6,0,.2,1);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:clamp(1rem,1.25vw,1.12rem);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.mono{font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+.label{font-family:var(--mono);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 18px}
+h1,h2,h3{font-family:var(--display);text-transform:uppercase;letter-spacing:-.015em;line-height:.95;margin:0;color:var(--fg)}
+h2{font-size:clamp(1.9rem,4.4vw,3.6rem);font-weight:800;margin-bottom:22px}
+h3{font-size:1.05rem;font-weight:700;letter-spacing:0;line-height:1.2}
+p{margin:0 0 16px;max-width:62ch}
+.muted{color:var(--muted)}
+section{padding-block:clamp(64px,9vw,120px);border-top:1px solid var(--line)}
+/* grain */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.06;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='.9'/></svg>")}
+/* nav */
+nav.top{position:sticky;top:0;z-index:40;background:rgba(8,8,7,.86);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:1.05rem;letter-spacing:.02em;text-decoration:none}
+.brand small{font-family:var(--mono);font-weight:400;font-size:.68rem;color:var(--muted);letter-spacing:.1em;margin-left:10px}
+.btn{display:inline-block;font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--accent);border:1px solid var(--accent);border-radius:2.4px;padding:13px 22px;transition:background .3s var(--ease),color .3s var(--ease)}
+.btn:hover,.btn:focus-visible{background:var(--accent);color:#080807;outline:none}
+.btn.solid{background:var(--accent);color:#080807}
+.btn.solid:hover{background:transparent;color:var(--accent)}
+/* hero */
+.hero{position:relative;padding-block:clamp(72px,12vw,160px) clamp(56px,8vw,110px);border-top:0;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 20% 30%,rgba(8,8,7,0) 0%,rgba(8,8,7,.5) 72%);pointer-events:none}
+.hero .glow{position:absolute;width:520px;height:520px;border-radius:50%;background:rgba(255,94,0,.10);filter:blur(120px);top:-120px;right:-140px;pointer-events:none}
+.wordmark{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(3.6rem,15vw,13rem);line-height:.85;letter-spacing:-.04em;margin:0 0 26px}
+.wordmark .acc{color:var(--accent)}
+.hero .lede{font-size:clamp(1.25rem,2.6vw,2rem);line-height:1.3;max-width:30ch;margin-bottom:26px;color:var(--fg)}
+.hero .sub{color:var(--muted);max-width:56ch;margin-bottom:34px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.endorse{margin-top:46px;color:var(--dim)}
+/* problem */
+.grid-2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,5vw,80px);align-items:start}
+.rows{border-top:1px solid var(--line)}
+.rows .r{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}
+.rows .r .k{font-family:var(--mono);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);padding-top:3px}
+.rows .r .v{color:var(--muted)}
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--accent);border-left:1px solid var(--line)}
+.step{padding:22px 20px 26px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-width:0;position:relative}
+.step .n{font-family:var(--mono);font-size:1.5rem;color:var(--accent);line-height:1;margin-bottom:12px}
+.step h3{margin-bottom:8px}
+.step p{font-size:.92rem;color:var(--muted);margin:0}
+/* screens */
+.screens{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.screen{background:var(--card);border:1px solid var(--line);border-radius:5px;overflow:hidden;min-width:0;display:flex;flex-direction:column}
+.screen .bar{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+.screen .bar b{color:var(--fg);font-weight:400}
+.screen .body{padding:14px;flex:1;font-size:.82rem;line-height:1.45}
+.screen .cap{padding:14px 16px 18px;border-top:1px solid var(--line)}
+.screen .cap h3{font-size:.95rem;margin-bottom:6px}
+.screen .cap p{font-size:.86rem;color:var(--muted);margin:0}
+.chip{display:inline-block;font-family:var(--mono);font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;padding:2px 6px;border:1px solid var(--line);border-radius:2.4px;color:var(--muted)}
+.chip.a{border-color:var(--accent);color:var(--accent)}
+.chip.ok{border-color:var(--ok);color:var(--ok)}
+.chip.w{border-color:var(--warn);color:var(--warn)}
+/* calendar */
+.cal{display:grid;grid-template-columns:46px repeat(7,minmax(0,1fr));gap:3px;font-family:var(--mono);font-size:.6rem}
+.cal .h{color:var(--dim);text-align:center;padding-bottom:4px}
+.cal .s{color:var(--muted);display:flex;align-items:center}
+.cal .d{height:26px;border:1px solid var(--line2);border-radius:2px;background:#0f0f0e}
+.cal .d.bk{background:rgba(255,94,0,.85);border-color:var(--accent)}
+.cal .d.ap{background:repeating-linear-gradient(45deg,rgba(255,94,0,.35) 0 3px,transparent 3px 6px);border-color:rgba(255,94,0,.6)}
+.legend{display:flex;gap:12px;margin-top:10px;flex-wrap:wrap}
+.legend span{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:.6rem;color:var(--muted);text-transform:uppercase}
+.legend i{width:10px;height:10px;display:inline-block;border-radius:1px}
+/* generic list rows in mockups */
+.li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--line2)}
+.li:last-child{border-bottom:0}
+.li .t{color:var(--fg);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.li .s2{color:var(--dim);font-family:var(--mono);font-size:.62rem;text-transform:uppercase}
+.big{font-family:var(--display);font-weight:800;font-size:1.6rem;color:var(--fg);line-height:1}
+.meter{height:6px;background:var(--line2);border-radius:3px;overflow:hidden;margin:8px 0 4px}
+.meter i{display:block;height:100%;background:var(--accent)}
+.sig{margin-top:10px;border:1px dashed var(--line);border-radius:3px;padding:10px;text-align:center;font-family:var(--mono);font-size:.62rem;color:var(--dim);text-transform:uppercase}
+.phone{max-width:210px;margin:0 auto;border:1px solid var(--line);border-radius:18px;padding:12px 10px;background:#0c0c0b}
+.chk{display:flex;gap:8px;align-items:flex-start;padding:6px 0;border-bottom:1px solid var(--line2)}
+.chk:last-child{border-bottom:0}
+.box{width:12px;height:12px;border:1px solid var(--muted);border-radius:2px;flex:0 0 12px;margin-top:3px}
+.box.on{background:var(--accent);border-color:var(--accent)}
+/* modules */
+.mods{border-top:1px solid var(--line)}
+.mod{display:grid;grid-template-columns:70px minmax(0,1fr) minmax(0,1.4fr);gap:20px;padding:20px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.mod .n{font-family:var(--mono);color:var(--accent);font-size:.9rem}
+.mod p{color:var(--muted);margin:0;font-size:.95rem}
+/* phases */
+.phases{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--accent)}
+.ph{padding:20px 16px 22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-width:0}
+.ph:first-child{border-left:1px solid var(--line)}
+.ph .d{font-family:var(--mono);font-size:.7rem;color:var(--accent);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px}
+.ph p{font-size:.88rem;color:var(--muted);margin:8px 0 0}
+.total{margin-top:18px;color:var(--muted)}
+/* origin + cta */
+.origin{background:var(--deep)}
+.quote{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:clamp(1.5rem,3.4vw,2.6rem);line-height:1.02;max-width:24ch;margin-bottom:22px}
+.cta{text-align:left}
+.contact{margin-top:28px;display:flex;flex-wrap:wrap;gap:22px;color:var(--muted)}
+.contact span{user-select:all}
+footer{border-top:1px solid var(--line);padding-block:30px 40px;color:var(--dim)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+/* responsive */
+@media (max-width:980px){
+  .screens{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .flow{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .phases{grid-template-columns:minmax(0,1fr)}
+  .ph{border-left:1px solid var(--line)}
+}
+@media (max-width:720px){
+  .grid-2{grid-template-columns:minmax(0,1fr)}
+  .screens{grid-template-columns:minmax(0,1fr)}
+  .rows .r{grid-template-columns:minmax(0,1fr);gap:4px}
+  .mod{grid-template-columns:44px minmax(0,1fr)}
+  .mod p{grid-column:2}
+  .brand small{display:none}
+}
+@media (max-width:480px){ .flow{grid-template-columns:minmax(0,1fr)} }
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<nav class="top" aria-label="Principal">
+  <div class="wrap">
+    <a class="brand" href="#inicio">Capitán<small>por wmn/nd</small></a>
+    <a class="btn" href="#demo">Agendar demo</a>
+  </div>
+</nav>
+
+<header class="hero" id="inicio">
+  <div class="glow" aria-hidden="true"></div>
+  <div class="wrap" style="position:relative">
+    <p class="label">Plataforma de gestión para salones de eventos</p>
+    <h1 class="wordmark">Capitán<span class="acc">.</span></h1>
+    <p class="lede">Un evento completo, de la primera llamada al último invitado, en un solo lugar.</p>
+    <p class="sub">Ventas, contrato, pagos, calendario, montaje, personal y cliente, conectados. Hecha para cómo se opera un salón en México: apartados de fecha, degustación, gramaje, entrega de vinos y liquidación antes del evento.</p>
+    <div class="cta-row">
+      <a class="btn solid" href="#demo">Ver una demo de 30 minutos</a>
+      <a class="btn" href="#pantallas">Ver pantallas</a>
+    </div>
+    <p class="mono endorse">Capitán · por wmn/nd · CDMX</p>
+  </div>
+</header>
+
+<section id="problema">
+  <div class="wrap grid-2">
+    <div>
+      <p class="label">[El problema]</p>
+      <h2>Hoy el evento vive en cinco lugares.</h2>
+      <p class="muted">Cada área tiene su parte del evento y nadie tiene el evento completo. El costo aparece en las fechas encimadas, los pagos sin seguimiento y el montaje que depende de la memoria de una persona.</p>
+    </div>
+    <div class="rows">
+      <div class="r"><div class="k">Prospectos</div><div class="v">En WhatsApp y en la libreta del vendedor. Si el vendedor se va, se van con él.</div></div>
+      <div class="r"><div class="k">Fechas</div><div class="v">En un calendario de papel o en un Excel que solo una persona actualiza.</div></div>
+      <div class="r"><div class="k">Contratos</div><div class="v">Copiados de un contrato anterior, con los cálculos hechos a mano.</div></div>
+      <div class="r"><div class="k">Pagos</div><div class="v">Anticipos en efectivo, transferencia y tarjeta, sin un estado de cuenta por evento.</div></div>
+      <div class="r"><div class="k">Montaje</div><div class="v">Órdenes impresas, mantelería contada al momento y el checklist en la cabeza del capitán.</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="flujo">
+  <div class="wrap">
+    <p class="label">[El flujo completo]</p>
+    <h2>De la primera llamada<br>a la encuesta de salida.</h2>
+    <p class="muted" style="margin-bottom:34px">Capitán sigue el orden real de un salón. Cada paso alimenta el siguiente, sin volver a capturar.</p>
+    <div class="flow">
+      <div class="step"><div class="n">01</div><h3>Prospecto</h3><p>Llega por correo, redes o WhatsApp. Queda en la base con su vendedor y su siguiente paso.</p></div>
+      <div class="step"><div class="n">02</div><h3>Visita y cotización</h3><p>Recorrido por el salón y cotización por paquete, número de invitados y servicios adicionales.</p></div>
+      <div class="step"><div class="n">03</div><h3>Apartado y contrato</h3><p>Se bloquean fecha y horario. El contrato sale del evento, con folio, y se firma en digital.</p></div>
+      <div class="step"><div class="n">04</div><h3>Anticipo y pagos</h3><p>Efectivo, transferencia o tarjeta, con recibo y estado de cuenta por evento.</p></div>
+      <div class="step"><div class="n">05</div><h3>Detallado</h3><p>Tipo de evento, menú y tiempos, degustación, lista de invitados y gramaje por platillo.</p></div>
+      <div class="step"><div class="n">06</div><h3>Logística</h3><p>Orden de montaje, inventario de mantelería, entrega de vinos e insumos por unidad.</p></div>
+      <div class="step"><div class="n">07</div><h3>Día del evento</h3><p>Liquidación comprobada, checklist del personal, salida de banquete y revisión de gramaje.</p></div>
+      <div class="step"><div class="n">08</div><h3>Salida y reportes</h3><p>Encuesta por QR, obsequio controlado y reportes de ingresos, costos y nómina por evento.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="pantallas">
+  <div class="wrap">
+    <p class="label">[Pantallas]</p>
+    <h2>Lo que ve cada quien.</h2>
+    <p class="muted" style="margin-bottom:34px">Pantallas de muestra con datos ficticios.</p>
+    <div class="screens">
+
+      <article class="screen">
+        <div class="bar"><b>Calendario</b><span>Mayo 2027</span></div>
+        <div class="body">
+          <div class="cal" role="img" aria-label="Calendario de dos salones con fechas contratadas y apartadas">
+            <div></div><div class="h">L</div><div class="h">M</div><div class="h">M</div><div class="h">J</div><div class="h">V</div><div class="h">S</div><div class="h">D</div>
+            <div class="s">Salón A</div><div class="d"></div><div class="d"></div><div class="d"></div><div class="d"></div><div class="d bk"></div><div class="d bk"></div><div class="d ap"></div>
+            <div class="s">Salón B</div><div class="d"></div><div class="d"></div><div class="d"></div><div class="d ap"></div><div class="d bk"></div><div class="d"></div><div class="d bk"></div>
+            <div class="s">Salón A</div><div class="d"></div><div class="d"></div><div class="d"></div><div class="d"></div><div class="d ap"></div><div class="d bk"></div><div class="d"></div>
+            <div class="s">Salón B</div><div class="d"></div><div class="d"></div><div class="d"></div><div class="d"></div><div class="d"></div><div class="d bk"></div><div class="d ap"></div>
+          </div>
+          <div class="legend"><span><i style="background:var(--accent)"></i>Contratada</span><span><i style="background:repeating-linear-gradient(45deg,rgba(255,94,0,.5) 0 2px,transparent 2px 4px);border:1px solid rgba(255,94,0,.6)"></i>Apartada</span><span><i style="border:1px solid var(--line)"></i>Libre</span></div>
+        </div>
+        <div class="cap"><h3>Dos salones, un calendario</h3><p>Disponibilidad en tiempo real, apartados con vencimiento y bloqueo de doble reserva.</p></div>
+      </article>
+
+      <article class="screen">
+        <div class="bar"><b>Prospectos</b><span>Vendedor: Ana R.</span></div>
+        <div class="body">
+          <div class="li"><span class="t">Boda · Fam. Ortega</span><span class="chip a">Visita jue</span></div>
+          <div class="li"><span class="t">XV años · Valeria M.</span><span class="chip w">Cotización</span></div>
+          <div class="li"><span class="t">Corporativo · Grupo Nova</span><span class="chip ok">Apartó</span></div>
+          <div class="li"><span class="t">Graduación · Prepa 14</span><span class="chip">Llamar hoy</span></div>
+          <div class="li"><span class="t">Aniversario · Sres. Peña</span><span class="chip">Nuevo</span></div>
+        </div>
+        <div class="cap"><h3>Ningún prospecto sin seguimiento</h3><p>Cada contacto con su estado, su vendedor y el siguiente paso. Cotizaciones por paquete en minutos.</p></div>
+      </article>
+
+      <article class="screen">
+        <div class="bar"><b>Contrato</b><span>Folio 2027-0142</span></div>
+        <div class="body">
+          <div class="li"><span class="t">Boda · Salón A</span><span class="s2">Sáb 15 may</span></div>
+          <div class="li"><span class="t">Paquete Platino · 220 pax</span><span class="s2">200 ad · 20 niños</span></div>
+          <div class="li"><span class="t">Adicionales</span><span class="s2">DJ · candy bar</span></div>
+          <div class="li"><span class="t">Total</span><span class="s2" style="color:var(--fg)">$ 000,000</span></div>
+          <div class="sig">Firma digital del cliente · pendiente</div>
+        </div>
+        <div class="cap"><h3>El contrato sale del evento</h3><p>Plantillas por tipo de evento, cálculos automáticos, versiones y firma desde el celular.</p></div>
+      </article>
+
+      <article class="screen">
+        <div class="bar"><b>Pagos</b><span>Folio 2027-0142</span></div>
+        <div class="body">
+          <p class="mono" style="color:var(--dim);margin:0 0 4px">Pagado</p>
+          <div class="big">60%</div>
+          <div class="meter"><i style="width:60%"></i></div>
+          <div class="li"><span class="t">Anticipo · transferencia</span><span class="chip ok">Recibo 0311</span></div>
+          <div class="li"><span class="t">Segundo pago · tarjeta</span><span class="chip ok">Recibo 0398</span></div>
+          <div class="li"><span class="t">Liquidación · 15 días antes</span><span class="chip w">Recordatorio</span></div>
+        </div>
+        <div class="cap"><h3>Estado de cuenta por evento</h3><p>Anticipos, recibos foliados, recordatorios por correo y WhatsApp, y liquidación comprobada antes del día.</p></div>
+      </article>
+
+      <article class="screen">
+        <div class="bar"><b>App del personal</b><span>Sáb 15 may</span></div>
+        <div class="body">
+          <div class="phone">
+            <p class="mono" style="color:var(--accent);margin:0 0 8px">Capitán · Salón A</p>
+            <div class="chk"><span class="box on"></span><span>Montaje 22 mesas redondas</span></div>
+            <div class="chk"><span class="box on"></span><span>Mantelería marfil · 24 piezas</span></div>
+            <div class="chk"><span class="box on"></span><span>Entrega de vinos · 36 botellas</span></div>
+            <div class="chk"><span class="box"></span><span>Salida de banquete 21:30</span></div>
+            <div class="chk"><span class="box"></span><span>Revisión de gramaje</span></div>
+          </div>
+        </div>
+        <div class="cap"><h3>El checklist en el bolsillo</h3><p>Tareas por persona, montaje, incidencias con foto y registro de asistencia del personal.</p></div>
+      </article>
+
+      <article class="screen">
+        <div class="bar"><b>Portal del cliente</b><span>Boda Ortega</span></div>
+        <div class="body">
+          <div class="li"><span class="t">Menú de tres tiempos</span><span class="chip ok">Aprobado</span></div>
+          <div class="li"><span class="t">Degustación</span><span class="chip a">Jue 22 abr</span></div>
+          <div class="li"><span class="t">Lista de invitados</span><span class="chip w">198 / 220</span></div>
+          <div class="li"><span class="t">Distribución de mesas</span><span class="chip">Por aprobar</span></div>
+          <div class="li"><span class="t">Saldo pendiente</span><span class="s2">40%</span></div>
+        </div>
+        <div class="cap"><h3>El cliente ve lo suyo</h3><p>Contrato, pagos, menú, degustación, invitados y mesas, sin llamadas de por medio. Encuesta por QR al salir.</p></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="modulos">
+  <div class="wrap">
+    <p class="label">[Siete módulos]</p>
+    <h2>Un solo sistema.</h2>
+    <div class="mods">
+      <div class="mod"><span class="n">01</span><h3>Clientes y ventas</h3><p>Base de prospectos, seguimiento por vendedor, historial y cotizaciones por paquete.</p></div>
+      <div class="mod"><span class="n">02</span><h3>Contratación digital</h3><p>Contratos desde el evento, plantillas por tipo, cálculo automático, versiones y firma digital.</p></div>
+      <div class="mod"><span class="n">03</span><h3>Gestión financiera</h3><p>Anticipos y liquidaciones, recibos foliados, recordatorios y facturación electrónica (CFDI).</p></div>
+      <div class="mod"><span class="n">04</span><h3>Planificación y logística</h3><p>Calendario de salones, montajes, inventario de insumos y mantelería, y asignación de personal.</p></div>
+      <div class="mod"><span class="n">05</span><h3>App del personal</h3><p>Tareas, montaje, menú, incidencias con foto y asistencia, desde el celular.</p></div>
+      <div class="mod"><span class="n">06</span><h3>Portal del cliente</h3><p>Contrato, estado de cuenta, aprobaciones de menú y mesas, mensajes y encuesta de salida.</p></div>
+      <div class="mod"><span class="n">07</span><h3>Inteligencia de negocio</h3><p>Ocupación, ingresos por salón y unidad, costos por evento y rentabilidad por paquete.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="implementacion">
+  <div class="wrap">
+    <p class="label">[Implementación]</p>
+    <h2>Cinco fases, sin detener la operación.</h2>
+    <div class="phases">
+      <div class="ph"><div class="d">Fase 1 · 20 días</div><h3>Diagnóstico</h3><p>Procesos actuales, formatos, paquetes y roles del salón.</p></div>
+      <div class="ph"><div class="d">Fase 2 · 40 días</div><h3>Base</h3><p>Ventas, contratación y finanzas.</p></div>
+      <div class="ph"><div class="d">Fase 3 · 20 días</div><h3>Operación</h3><p>Logística, app del personal, portal del cliente y reportes.</p></div>
+      <div class="ph"><div class="d">Fase 4 · 10 días</div><h3>Pruebas</h3><p>Eventos reales, ajustes y migración de datos.</p></div>
+      <div class="ph"><div class="d">Fase 5 · 10 días</div><h3>Arranque</h3><p>Lanzamiento por área y capacitación por perfil.</p></div>
+    </div>
+    <p class="mono total">De 90 a 100 días hábiles, con uso en paralelo del sistema anterior durante el arranque.</p>
+  </div>
+</section>
+
+<section class="origin" id="demo">
+  <div class="wrap cta">
+    <p class="label">[Origen]</p>
+    <p class="quote">Diseñada a partir de la operación de un salón con dos espacios.</p>
+    <p class="muted">Cada paso del flujo, cada formato y cada reporte salió de cómo trabaja un salón de eventos en el Estado de México, no de un software genérico adaptado.</p>
+    <p style="margin-top:30px">Se la mostramos en 30 minutos con un evento real de su calendario, en su salón o por videollamada.</p>
+    <div class="cta-row" style="margin-top:22px">
+      <a class="btn solid" href="https://wa.me/525514993121?text=Hola%2C%20quiero%20ver%20una%20demo%20de%20Capit%C3%A1n" target="_blank" rel="noopener">Agendar por WhatsApp</a>
+      <a class="btn" href="mailto:pulse@wemakenoisenotdigital.com?subject=Demo%20de%20Capit%C3%A1n">Escribir un correo</a>
+    </div>
+    <div class="contact mono"><span>55 1499 3121</span><span>pulse@wemakenoisenotdigital.com</span></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap mono">
+    <span>Capitán · plataforma para salones de eventos · por wmn/nd</span>
+    <span>Calle Isabel la Católica 964, piso 1 · CDMX</span>
+  </div>
+</footer>
+
+</body>
+</html>
