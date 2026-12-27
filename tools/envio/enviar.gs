@@ -598,31 +598,11 @@ function enviarCapitanBaikal() {
 }
 
 // ─── 2026-12-26 · Postulación Curadores (desde tu Gmail personal) ──────
-// Subject is the one the ad asks for. CV and portfolio go as PDF attachments.
+// Subject is the one the ad asks for. No attachments: iPhone Mail stacks them under the footer.
 const ASUNTO_CURADORES = 'Diseño Gráfico | Curadores';
 function probarCuradores() {
-  enviarConPdf_('curadores', 'juanluis.contreras@gmail.com', ASUNTO_CURADORES);
+  enviar_('curadores', 'juanluis.contreras@gmail.com', ASUNTO_CURADORES);
 }
 function enviarCuradores() {
-  enviarConPdf_('curadores', 'danielaurdi31@gmail.com', ASUNTO_CURADORES);
-}
-function enviarConPdf_(pagina, para, asunto) {
-  const sitio = 'https://wemakenoisenotdigital.com/';
-  const leer = function (ruta) {
-    const r = UrlFetchApp.fetch(sitio + ruta + '?v=' + Date.now(), { muteHttpExceptions: true });
-    if (r.getResponseCode() !== 200) {
-      throw new Error('No se pudo leer ' + sitio + ruta + ' (código ' + r.getResponseCode() + ')');
-    }
-    return r;
-  };
-  const html = leer(pagina + '.html').getContentText('UTF-8');
-  const cv = leer('docs/curriculum.pdf').getBlob().setName('Juan Luis Contreras - CV.pdf');
-  const portafolio = leer('docs/portafolio-2026.pdf').getBlob().setName('Juan Luis Contreras - Portafolio 2026.pdf');
-  GmailApp.sendEmail(para, asunto,
-    'Juan Luis Contreras. Ver en navegador: ' + sitio + pagina + '.html', {
-    htmlBody: html,
-    name: 'Juan Luis Contreras',
-    attachments: [cv, portafolio]
-  });
-  Logger.log('Enviado a ' + para + ' con CV y Portafolio');
+  enviar_('curadores', 'danielaurdi31@gmail.com', ASUNTO_CURADORES);
 }
