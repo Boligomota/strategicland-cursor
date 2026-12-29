@@ -60,6 +60,6 @@ P=['Me postulo a la Coordinación de Diseño. Soy diseñador gráfico y director
 '<b>Planeación.</b> Divido y calendarizo las tareas, les doy seguimiento y ajusto cuando cambian las circunstancias.',
 '<b>Crecimiento.</b> Me comunico con apertura, doy retroalimentación y apoyo técnico, y ayudo a que cada persona desarrolle sus fortalezas.',
 'Así trabajé en los informes anuales de Ford, en el portal de ETHOS, un think tank de políticas públicas, y en Street Trees by Absolut, intervención urbana en los shortlists de Cannes Lions 2019.',
-'Creo en un diseño que conecta a las personas y provoca cambios.','Gracias por su tiempo.']
+'Creo en un diseño que conecta a las personas y hace posible otro tipo de realidad.','Gracias por su tiempo.']
 let=head+'<div style="border-top:1px solid #080807;margin-top:20px;padding-top:9px" class="m">Carta de motivos · Coordinación de Diseño</div><div class="l"><p>Equipo de Oxfam México:</p>'+''.join(f'<p>{p}</p>' for p in P)+'<p style="margin-top:26px"><b>Juan Luis Contreras</b></p></div>'
 open('carta.html','w').write(page('Carta de motivos · Juan Luis Contreras',let,'.l{max-width:150mm;margin-top:34px;font-size:11.5pt;line-height:1.55}.l p{margin:0 0 12px}'))
