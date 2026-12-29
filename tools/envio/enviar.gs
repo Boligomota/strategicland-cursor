@@ -606,3 +606,29 @@ function probarCuradores() {
 function enviarCuradores() {
   enviar_('curadores', 'danielaurdi31@gmail.com', ASUNTO_CURADORES);
 }
+
+// ─── 2026-12-28 · Postulación Oxfam México (desde tu Gmail personal) ──────
+// The call requires CV and cover letter as documents, so both go attached.
+const ASUNTO_OXFAM = 'Coordinación de Diseño · Juan Luis Contreras';
+function probarOxfam() { enviarOxfam_('juanluis.contreras@gmail.com'); }
+function enviarOxfam() { enviarOxfam_('rrhh@oxfammexico.org'); }
+function enviarOxfam_(para) {
+  const sitio = 'https://wemakenoisenotdigital.com/';
+  const leer = function (ruta) {
+    const r = UrlFetchApp.fetch(sitio + ruta + '?v=' + Date.now(), { muteHttpExceptions: true });
+    if (r.getResponseCode() !== 200) {
+      throw new Error('No se pudo leer ' + sitio + ruta + ' (código ' + r.getResponseCode() + ')');
+    }
+    return r;
+  };
+  const html = leer('oxfam.html').getContentText('UTF-8');
+  const cv = leer('docs/strategic-framework.pdf').getBlob().setName('Juan Luis Contreras - CV.pdf');
+  const carta = leer('docs/carta-oxfam.pdf').getBlob().setName('Juan Luis Contreras - Carta de motivos.pdf');
+  GmailApp.sendEmail(para, ASUNTO_OXFAM,
+    'Juan Luis Contreras. Ver en navegador: ' + sitio + 'oxfam.html', {
+    htmlBody: html,
+    name: 'Juan Luis Contreras',
+    attachments: [cv, carta]
+  });
+  Logger.log('Enviado a ' + para + ' con CV y carta');
+}
